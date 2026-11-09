@@ -1,0 +1,49 @@
+{
+  "url": "http://localhost:4179/",
+  "reproduce": false,
+  "passed": 6,
+  "failures": 0,
+  "errors": [],
+  "rows": [
+    {
+      "c": "qin",
+      "id": "counter",
+      "grabbed": true,
+      "damage": 145,
+      "expected": 145,
+      "paused": false
+    },
+    {
+      "c": "musubi",
+      "id": "straight",
+      "grabbed": true,
+      "damage": 170,
+      "expected": 170,
+      "paused": false
+    },
+    {
+      "c": "musubi",
+      "id": "counter",
+      "grabbed": true,
+      "damage": 190,
+      "expected": 190,
+      "paused": false
+    },
+    {
+      "c": "bo",
+      "id": "straight",
+      "grabbed": true,
+      "damage": 160,
+      "expected": 160,
+      "paused": false
+    },
+    {
+      "c": "bo",
+      "id": "counter",
+      "grabbed": true,
+      "damage": 180,
+      "expected": 180,
+      "paused": false
+    }
+  ]
+}

@@ -1,0 +1,2407 @@
+{
+  "characters": {
+    "lie": {
+      "id": "lie",
+      "name": "烈",
+      "english": "LIE",
+      "style": "泰拳 · 肘膝压迫",
+      "description": "以膝截步，以肘收寸。",
+      "strength": "前蹬拦截 · 肘膝短打",
+      "weakness": "回撤慢，肘膝要近身，重腿收势长",
+      "speed": 1.55,
+      "retreat": 1.2,
+      "jumpSpeed": 2,
+      "hurtWidth": 30,
+      "bodyWidth": 30,
+      "moves": {
+        "jab": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "elbow",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 3,
+          "driftEnd": 7,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "jab",
+          "name": "短摆肘",
+          "english": "SHORT ELBOW",
+          "startup": 7,
+          "active": 3,
+          "recovery": 19,
+          "damage": 42,
+          "reach": 52,
+          "hitstun": 11,
+          "blockstun": 7,
+          "push": 15,
+          "stop": 5,
+          "level": "mid",
+          "path": [
+            [
+              43,
+              -64
+            ],
+            [
+              41,
+              -64
+            ],
+            [
+              43,
+              -64
+            ]
+          ],
+          "size": [
+            18,
+            18
+          ]
+        },
+        "straight": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 3,
+          "driftEnd": 11,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "straight",
+          "name": "前蹬",
+          "english": "TEEP",
+          "startup": 11,
+          "active": 3,
+          "recovery": 28,
+          "damage": 65,
+          "reach": 90,
+          "hitstun": 16,
+          "blockstun": 9,
+          "push": 34,
+          "stop": 8,
+          "level": "mid",
+          "path": [
+            [
+              28,
+              -64
+            ],
+            [
+              67,
+              -64
+            ],
+            [
+              80,
+              -64
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "upper": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "knee",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 1.7142857142857142,
+          "driftStart": 3,
+          "driftEnd": 10,
+          "launch": -6.6,
+          "knockdown": 0,
+          "id": "upper",
+          "name": "进步冲膝",
+          "english": "STEP KNEE",
+          "startup": 10,
+          "active": 4,
+          "recovery": 32,
+          "damage": 105,
+          "reach": 52,
+          "hitstun": 20,
+          "blockstun": 11,
+          "push": 22,
+          "stop": 10,
+          "level": "mid",
+          "path": [
+            [
+              28,
+              -55
+            ],
+            [
+              42,
+              -64
+            ],
+            [
+              40,
+              -72
+            ],
+            [
+              38,
+              -77
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "sweep": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 3,
+          "driftEnd": 13,
+          "launch": 0,
+          "knockdown": 16,
+          "id": "sweep",
+          "name": "低位胫扫",
+          "english": "LOW SHIN KICK",
+          "startup": 13,
+          "active": 4,
+          "recovery": 29,
+          "damage": 75,
+          "reach": 82,
+          "hitstun": 16,
+          "blockstun": 9,
+          "push": 15,
+          "stop": 8,
+          "level": "low",
+          "path": [
+            [
+              28,
+              -10
+            ],
+            [
+              50,
+              -10
+            ],
+            [
+              72,
+              -10
+            ],
+            [
+              72,
+              -10
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "counter": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "elbow",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": -0.5714285714285714,
+          "driftStart": 3,
+          "driftEnd": 17,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "counter",
+          "name": "退步横肘",
+          "english": "RETREAT ELBOW",
+          "startup": 17,
+          "active": 3,
+          "recovery": 34,
+          "damage": 95,
+          "reach": 66,
+          "hitstun": 20,
+          "blockstun": 11,
+          "push": 22,
+          "stop": 10,
+          "level": "mid",
+          "path": [
+            [
+              28,
+              -64
+            ],
+            [
+              50,
+              -64
+            ],
+            [
+              57,
+              -64
+            ]
+          ],
+          "size": [
+            18,
+            18
+          ]
+        },
+        "air": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "knee",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 3,
+          "driftEnd": 8,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "air",
+          "name": "飞膝",
+          "english": "FLYING KNEE",
+          "startup": 8,
+          "active": 4,
+          "recovery": 23,
+          "damage": 85,
+          "reach": 50,
+          "hitstun": 16,
+          "blockstun": 9,
+          "push": 15,
+          "stop": 8,
+          "level": "high",
+          "path": [
+            [
+              28,
+              -42
+            ],
+            [
+              34,
+              -38
+            ],
+            [
+              40,
+              -34
+            ],
+            [
+              40,
+              -30
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        }
+      }
+    },
+    "yue": {
+      "id": "yue",
+      "name": "岳",
+      "english": "YUE",
+      "style": "八极拳 · 进步肘靠",
+      "description": "进半步，发整劲。",
+      "strength": "进步顶肘 · 沉身贴靠",
+      "weakness": "进身暴露躯干，长收势需要判断",
+      "speed": 1.6,
+      "retreat": 1.25,
+      "jumpSpeed": 2,
+      "hurtWidth": 32,
+      "bodyWidth": 32,
+      "moves": {
+        "jab": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "hand",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 1.3333333333333333,
+          "driftStart": 3,
+          "driftEnd": 6,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "jab",
+          "name": "撑拳",
+          "english": "BRACING PUNCH",
+          "startup": 6,
+          "active": 3,
+          "recovery": 17,
+          "damage": 40,
+          "reach": 58,
+          "hitstun": 11,
+          "blockstun": 7,
+          "push": 10,
+          "stop": 5,
+          "level": "mid",
+          "path": [
+            [
+              48,
+              -64
+            ],
+            [
+              46,
+              -64
+            ],
+            [
+              48,
+              -64
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "straight": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "elbow",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 2.25,
+          "driftStart": 3,
+          "driftEnd": 11,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "straight",
+          "name": "进步顶肘",
+          "english": "ADVANCING ELBOW",
+          "startup": 11,
+          "active": 3,
+          "recovery": 28,
+          "damage": 85,
+          "reach": 54,
+          "hitstun": 16,
+          "blockstun": 9,
+          "push": 17,
+          "stop": 8,
+          "level": "mid",
+          "path": [
+            [
+              28,
+              -64
+            ],
+            [
+              41,
+              -64
+            ],
+            [
+              45,
+              -64
+            ]
+          ],
+          "size": [
+            18,
+            18
+          ]
+        },
+        "upper": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "elbow",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0.8571428571428571,
+          "driftStart": 3,
+          "driftEnd": 10,
+          "launch": -6.8,
+          "knockdown": 0,
+          "id": "upper",
+          "name": "提身挑肘",
+          "english": "RISING ELBOW",
+          "startup": 10,
+          "active": 4,
+          "recovery": 33,
+          "damage": 105,
+          "reach": 45,
+          "hitstun": 20,
+          "blockstun": 11,
+          "push": 22,
+          "stop": 10,
+          "level": "mid",
+          "path": [
+            [
+              26,
+              -60
+            ],
+            [
+              36,
+              -73
+            ],
+            [
+              34,
+              -87
+            ],
+            [
+              31,
+              -96
+            ]
+          ],
+          "size": [
+            18,
+            18
+          ]
+        },
+        "sweep": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0.4,
+          "driftStart": 3,
+          "driftEnd": 13,
+          "launch": 0,
+          "knockdown": 16,
+          "id": "sweep",
+          "name": "震脚截腿",
+          "english": "STAMP CHECK",
+          "startup": 13,
+          "active": 3,
+          "recovery": 28,
+          "damage": 65,
+          "reach": 75,
+          "hitstun": 16,
+          "blockstun": 9,
+          "push": 15,
+          "stop": 8,
+          "level": "low",
+          "path": [
+            [
+              28,
+              -10
+            ],
+            [
+              56,
+              -10
+            ],
+            [
+              65,
+              -10
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "counter": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "shoulder",
+          "lowProfile": false,
+          "hurt": {
+            "x": -22,
+            "y": -94,
+            "w": 83,
+            "h": 94
+          },
+          "hurtWindow": null,
+          "drift": 0.8,
+          "driftStart": 3,
+          "driftEnd": 18,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "counter",
+          "name": "回身贴靠",
+          "english": "TURNING BODY CHECK",
+          "startup": 18,
+          "active": 3,
+          "recovery": 36,
+          "damage": 110,
+          "reach": 66,
+          "hitstun": 20,
+          "blockstun": 11,
+          "push": 27,
+          "stop": 10,
+          "level": "mid",
+          "path": [
+            [
+              28,
+              -58
+            ],
+            [
+              48,
+              -58
+            ],
+            [
+              54,
+              -58
+            ]
+          ],
+          "size": [
+            24,
+            24
+          ]
+        },
+        "air": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "hand",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 3,
+          "driftEnd": 8,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "air",
+          "name": "腾空劈山掌",
+          "english": "AIR SPLITTING PALM",
+          "startup": 8,
+          "active": 4,
+          "recovery": 24,
+          "damage": 75,
+          "reach": 60,
+          "hitstun": 16,
+          "blockstun": 9,
+          "push": 15,
+          "stop": 8,
+          "level": "high",
+          "path": [
+            [
+              28,
+              -42
+            ],
+            [
+              39,
+              -38
+            ],
+            [
+              50,
+              -34
+            ],
+            [
+              50,
+              -30
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        }
+      }
+    },
+    "rin": {
+      "id": "rin",
+      "name": "凛",
+      "english": "RIN",
+      "style": "空手道 · 进退截击",
+      "description": "一线进退，一击即收。",
+      "strength": "追突惩罚 · 引步逆突",
+      "weakness": "持续压迫弱，突进挥空有破绽",
+      "speed": 1.85,
+      "retreat": 1.65,
+      "jumpSpeed": 2.25,
+      "hurtWidth": 28,
+      "bodyWidth": 30,
+      "moves": {
+        "jab": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "hand",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 3,
+          "driftEnd": 5,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "jab",
+          "name": "刻突",
+          "english": "KIZAMI ZUKI",
+          "startup": 5,
+          "active": 2,
+          "recovery": 16,
+          "damage": 33,
+          "reach": 58,
+          "hitstun": 11,
+          "blockstun": 7,
+          "push": 15,
+          "stop": 5,
+          "level": "mid",
+          "path": [
+            [
+              48,
+              -64
+            ],
+            [
+              48,
+              -64
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "straight": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "hand",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 1.7777777777777777,
+          "driftStart": 3,
+          "driftEnd": 12,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "straight",
+          "name": "追突",
+          "english": "OI ZUKI",
+          "startup": 12,
+          "active": 3,
+          "recovery": 29,
+          "damage": 88,
+          "reach": 78,
+          "hitstun": 16,
+          "blockstun": 9,
+          "push": 25,
+          "stop": 8,
+          "level": "mid",
+          "path": [
+            [
+              28,
+              -64
+            ],
+            [
+              58,
+              -64
+            ],
+            [
+              68,
+              -64
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "upper": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "hand",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 3,
+          "driftEnd": 8,
+          "launch": -6.8,
+          "knockdown": 0,
+          "id": "upper",
+          "name": "上扬里拳",
+          "english": "RISING BACKFIST",
+          "startup": 8,
+          "active": 4,
+          "recovery": 30,
+          "damage": 90,
+          "reach": 44,
+          "hitstun": 16,
+          "blockstun": 9,
+          "push": 22,
+          "stop": 8,
+          "level": "mid",
+          "path": [
+            [
+              26,
+              -60
+            ],
+            [
+              34,
+              -77
+            ],
+            [
+              32,
+              -95
+            ],
+            [
+              30,
+              -112
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "sweep": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 3,
+          "driftEnd": 12,
+          "launch": 0,
+          "knockdown": 16,
+          "id": "sweep",
+          "name": "足扫",
+          "english": "ASHI BARAI",
+          "startup": 12,
+          "active": 3,
+          "recovery": 27,
+          "damage": 58,
+          "reach": 72,
+          "hitstun": 11,
+          "blockstun": 7,
+          "push": 15,
+          "stop": 5,
+          "level": "low",
+          "path": [
+            [
+              28,
+              -10
+            ],
+            [
+              54,
+              -10
+            ],
+            [
+              62,
+              -10
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "counter": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "hand",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": -1.3846153846153846,
+          "driftStart": 3,
+          "driftEnd": 16,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "counter",
+          "name": "引步逆突",
+          "english": "RETREAT GYAKU ZUKI",
+          "startup": 16,
+          "active": 3,
+          "recovery": 36,
+          "damage": 95,
+          "reach": 90,
+          "hitstun": 20,
+          "blockstun": 11,
+          "push": 22,
+          "stop": 10,
+          "level": "mid",
+          "path": [
+            [
+              28,
+              -64
+            ],
+            [
+              67,
+              -64
+            ],
+            [
+              80,
+              -64
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "air": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 3,
+          "driftEnd": 7,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "air",
+          "name": "飞身前蹴",
+          "english": "AIR MAE GERI",
+          "startup": 7,
+          "active": 4,
+          "recovery": 22,
+          "damage": 65,
+          "reach": 62,
+          "hitstun": 16,
+          "blockstun": 9,
+          "push": 15,
+          "stop": 8,
+          "level": "high",
+          "path": [
+            [
+              28,
+              -42
+            ],
+            [
+              40,
+              -38
+            ],
+            [
+              52,
+              -34
+            ],
+            [
+              52,
+              -30
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        }
+      }
+    },
+    "arco": {
+      "id": "arco",
+      "name": "弧",
+      "english": "ARCO",
+      "style": "卡波耶拉 · 低姿旋踢",
+      "description": "以弧绕线，随步换势。",
+      "strength": "手撑旋踢 · 有限低姿闪避",
+      "weakness": "起手明显，伸腿仍暴露，旋踢收势长",
+      "speed": 1.8,
+      "retreat": 1.45,
+      "jumpSpeed": 2.35,
+      "hurtWidth": 28,
+      "bodyWidth": 30,
+      "moves": {
+        "jab": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 3,
+          "driftEnd": 8,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "jab",
+          "name": "半月前摆",
+          "english": "MEIA LUA DE FRENTE",
+          "startup": 8,
+          "active": 3,
+          "recovery": 20,
+          "damage": 38,
+          "reach": 64,
+          "hitstun": 11,
+          "blockstun": 7,
+          "push": 15,
+          "stop": 5,
+          "level": "mid",
+          "path": [
+            [
+              54,
+              -64
+            ],
+            [
+              52,
+              -64
+            ],
+            [
+              54,
+              -64
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "straight": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0.8,
+          "driftStart": 3,
+          "driftEnd": 13,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "straight",
+          "name": "正蹬",
+          "english": "BENCAO",
+          "startup": 13,
+          "active": 4,
+          "recovery": 30,
+          "damage": 78,
+          "reach": 88,
+          "hitstun": 16,
+          "blockstun": 9,
+          "push": 25,
+          "stop": 8,
+          "level": "mid",
+          "path": [
+            [
+              28,
+              -64
+            ],
+            [
+              53,
+              -64
+            ],
+            [
+              78,
+              -64
+            ],
+            [
+              78,
+              -64
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "upper": {
+          "kind": "strike",
+          "lowWindow": [
+            4,
+            10
+          ],
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": {
+            "x": -26,
+            "y": -122,
+            "w": 86,
+            "h": 122
+          },
+          "hurtWindow": [
+            12,
+            28
+          ],
+          "drift": 0,
+          "driftStart": 3,
+          "driftEnd": 12,
+          "launch": -6.8,
+          "knockdown": 0,
+          "id": "upper",
+          "name": "手撑倒踢",
+          "english": "SCORPION KICK",
+          "startup": 12,
+          "active": 4,
+          "recovery": 34,
+          "damage": 100,
+          "reach": 50,
+          "hitstun": 20,
+          "blockstun": 11,
+          "push": 22,
+          "stop": 10,
+          "level": "mid",
+          "path": [
+            [
+              26,
+              -60
+            ],
+            [
+              40,
+              -77
+            ],
+            [
+              38,
+              -95
+            ],
+            [
+              36,
+              -112
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "sweep": {
+          "kind": "strike",
+          "lowWindow": [
+            6,
+            19
+          ],
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 3,
+          "driftEnd": 15,
+          "launch": 0,
+          "knockdown": 16,
+          "id": "sweep",
+          "name": "贴地勾扫",
+          "english": "RASTEIRA",
+          "startup": 15,
+          "active": 4,
+          "recovery": 33,
+          "damage": 70,
+          "reach": 85,
+          "hitstun": 16,
+          "blockstun": 9,
+          "push": 15,
+          "stop": 8,
+          "level": "low",
+          "path": [
+            [
+              28,
+              -10
+            ],
+            [
+              52,
+              -10
+            ],
+            [
+              75,
+              -10
+            ],
+            [
+              75,
+              -10
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "counter": {
+          "kind": "strike",
+          "lowWindow": [
+            6,
+            18
+          ],
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": {
+            "x": -30,
+            "y": -94,
+            "w": 128,
+            "h": 94
+          },
+          "hurtWindow": [
+            22,
+            40
+          ],
+          "drift": -0.42105263157894735,
+          "driftStart": 3,
+          "driftEnd": 22,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "counter",
+          "name": "俯身旋踢",
+          "english": "MEIA LUA DE COMPASSO",
+          "startup": 22,
+          "active": 4,
+          "recovery": 40,
+          "damage": 108,
+          "reach": 98,
+          "hitstun": 20,
+          "blockstun": 11,
+          "push": 22,
+          "stop": 10,
+          "level": "mid",
+          "path": [
+            [
+              28,
+              -48
+            ],
+            [
+              60,
+              -51
+            ],
+            [
+              88,
+              -52
+            ],
+            [
+              86,
+              -52
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "air": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 3,
+          "driftEnd": 10,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "air",
+          "name": "腾空回旋",
+          "english": "AIR ARMADA",
+          "startup": 10,
+          "active": 5,
+          "recovery": 28,
+          "damage": 85,
+          "reach": 72,
+          "hitstun": 16,
+          "blockstun": 9,
+          "push": 15,
+          "stop": 8,
+          "level": "high",
+          "path": [
+            [
+              28,
+              -42
+            ],
+            [
+              41,
+              -39
+            ],
+            [
+              54,
+              -36
+            ],
+            [
+              62,
+              -33
+            ],
+            [
+              62,
+              -30
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        }
+      }
+    },
+    "qin": {
+      "id": "qin",
+      "name": "擒",
+      "english": "QIN",
+      "style": "散打 · 拳腿摔投",
+      "description": "拳腿开路，近身作决断。",
+      "strength": "侧踹接近 · 42px近身投",
+      "weakness": "投空破绽大，起跳退开抢先可反制",
+      "speed": 1.7,
+      "retreat": 1.25,
+      "jumpSpeed": 2.1,
+      "hurtWidth": 32,
+      "bodyWidth": 32,
+      "moves": {
+        "jab": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "hand",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 3,
+          "driftEnd": 6,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "jab",
+          "name": "迎面直拳",
+          "english": "INTERCEPT JAB",
+          "startup": 6,
+          "active": 3,
+          "recovery": 17,
+          "damage": 35,
+          "reach": 56,
+          "hitstun": 11,
+          "blockstun": 7,
+          "push": 15,
+          "stop": 5,
+          "level": "mid",
+          "path": [
+            [
+              46,
+              -64
+            ],
+            [
+              44,
+              -64
+            ],
+            [
+              46,
+              -64
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "straight": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 1.25,
+          "driftStart": 3,
+          "driftEnd": 11,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "straight",
+          "name": "垫步侧踹",
+          "english": "STEP SIDE KICK",
+          "startup": 11,
+          "active": 3,
+          "recovery": 27,
+          "damage": 72,
+          "reach": 82,
+          "hitstun": 16,
+          "blockstun": 9,
+          "push": 25,
+          "stop": 8,
+          "level": "mid",
+          "path": [
+            [
+              28,
+              -64
+            ],
+            [
+              61,
+              -64
+            ],
+            [
+              72,
+              -64
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "upper": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 3,
+          "driftEnd": 12,
+          "launch": -6.8,
+          "knockdown": 0,
+          "id": "upper",
+          "name": "高位摆腿",
+          "english": "RISING SWING KICK",
+          "startup": 12,
+          "active": 4,
+          "recovery": 34,
+          "damage": 100,
+          "reach": 56,
+          "hitstun": 20,
+          "blockstun": 11,
+          "push": 22,
+          "stop": 10,
+          "level": "mid",
+          "path": [
+            [
+              26,
+              -60
+            ],
+            [
+              46,
+              -77
+            ],
+            [
+              44,
+              -95
+            ],
+            [
+              42,
+              -112
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "sweep": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 3,
+          "driftEnd": 12,
+          "launch": 0,
+          "knockdown": 16,
+          "id": "sweep",
+          "name": "低扫截腿",
+          "english": "LOW CHECK",
+          "startup": 12,
+          "active": 4,
+          "recovery": 28,
+          "damage": 65,
+          "reach": 80,
+          "hitstun": 16,
+          "blockstun": 9,
+          "push": 15,
+          "stop": 8,
+          "level": "low",
+          "path": [
+            [
+              28,
+              -10
+            ],
+            [
+              49,
+              -10
+            ],
+            [
+              70,
+              -10
+            ],
+            [
+              70,
+              -10
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "counter": {
+          "kind": "throw",
+          "lowWindow": null,
+          "limb": "hand",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 3,
+          "driftEnd": 18,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "counter",
+          "name": "抱腰别摔",
+          "english": "BODY LOCK THROW",
+          "startup": 18,
+          "active": 2,
+          "recovery": 38,
+          "damage": 130,
+          "reach": 42,
+          "hitstun": 20,
+          "blockstun": 11,
+          "push": 22,
+          "stop": 10,
+          "level": "mid",
+          "path": [
+            [
+              28,
+              -64
+            ],
+            [
+              32,
+              -64
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "air": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 3,
+          "driftEnd": 8,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "air",
+          "name": "腾空劈腿",
+          "english": "AIR AXE KICK",
+          "startup": 8,
+          "active": 5,
+          "recovery": 24,
+          "damage": 70,
+          "reach": 60,
+          "hitstun": 16,
+          "blockstun": 9,
+          "push": 15,
+          "stop": 8,
+          "level": "high",
+          "path": [
+            [
+              28,
+              -42
+            ],
+            [
+              36,
+              -39
+            ],
+            [
+              45,
+              -36
+            ],
+            [
+              50,
+              -33
+            ],
+            [
+              50,
+              -30
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        }
+      }
+    },
+    "haku": {
+      "id": "haku",
+      "name": "白",
+      "english": "HAKU",
+      "style": "跆拳道 · 腿技控距",
+      "description": "以距离为尺，攻守留有余地。",
+      "strength": "提膝横踢 · 侧踹拦截",
+      "weakness": "抬腿与收膝有破绽，近身易被截断",
+      "hurtWidth": 28,
+      "bodyWidth": 30,
+      "speed": 1.65,
+      "retreat": 1.3,
+      "jumpSpeed": 2.15,
+      "moves": {
+        "jab": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 0,
+          "driftEnd": 0,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "jab",
+          "name": "前腿横踢",
+          "english": "LEAD ROUND KICK",
+          "startup": 5,
+          "active": 3,
+          "recovery": 13,
+          "damage": 35,
+          "reach": 55,
+          "hitstun": 11,
+          "blockstun": 7,
+          "push": 13,
+          "stop": 5,
+          "level": "mid",
+          "path": [
+            [
+              48,
+              -68
+            ],
+            [
+              48,
+              -68
+            ],
+            [
+              46,
+              -68
+            ]
+          ],
+          "size": [
+            14,
+            16
+          ]
+        },
+        "straight": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 1.8,
+          "driftStart": 6,
+          "driftEnd": 9,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "straight",
+          "name": "踏步侧踹",
+          "english": "STEP SIDE KICK",
+          "startup": 9,
+          "active": 3,
+          "recovery": 22,
+          "damage": 75,
+          "reach": 85,
+          "hitstun": 16,
+          "blockstun": 10,
+          "push": 25,
+          "stop": 8,
+          "level": "mid",
+          "path": [
+            [
+              38,
+              -66
+            ],
+            [
+              62,
+              -66
+            ],
+            [
+              77,
+              -66
+            ]
+          ],
+          "size": [
+            16,
+            18
+          ]
+        },
+        "upper": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 0,
+          "driftEnd": 0,
+          "launch": -7.1,
+          "knockdown": 0,
+          "id": "upper",
+          "name": "高位前踢",
+          "english": "RISING FRONT KICK",
+          "startup": 8,
+          "active": 5,
+          "recovery": 30,
+          "damage": 115,
+          "reach": 46,
+          "hitstun": 21,
+          "blockstun": 12,
+          "push": 20,
+          "stop": 11,
+          "level": "mid",
+          "path": [
+            [
+              34,
+              -70
+            ],
+            [
+              36,
+              -88
+            ],
+            [
+              34,
+              -105
+            ],
+            [
+              30,
+              -114
+            ],
+            [
+              28,
+              -114
+            ]
+          ],
+          "size": [
+            20,
+            22
+          ]
+        },
+        "sweep": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 0,
+          "driftEnd": 0,
+          "launch": 0,
+          "knockdown": 16,
+          "id": "sweep",
+          "name": "胫部截踢",
+          "english": "LOW CHECK KICK",
+          "startup": 11,
+          "active": 4,
+          "recovery": 25,
+          "damage": 65,
+          "reach": 82,
+          "hitstun": 16,
+          "blockstun": 10,
+          "push": 22,
+          "stop": 7,
+          "level": "low",
+          "path": [
+            [
+              33,
+              -10
+            ],
+            [
+              55,
+              -10
+            ],
+            [
+              72,
+              -10
+            ],
+            [
+              68,
+              -10
+            ]
+          ],
+          "size": [
+            20,
+            18
+          ]
+        },
+        "counter": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": -2,
+          "driftStart": 1,
+          "driftEnd": 7,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "counter",
+          "name": "转身后蹬",
+          "english": "TURNING BACK KICK",
+          "startup": 24,
+          "active": 4,
+          "recovery": 42,
+          "damage": 100,
+          "reach": 108,
+          "hitstun": 18,
+          "blockstun": 11,
+          "push": 32,
+          "stop": 10,
+          "level": "mid",
+          "path": [
+            [
+              40,
+              -48
+            ],
+            [
+              64,
+              -51
+            ],
+            [
+              86,
+              -52
+            ],
+            [
+              96,
+              -52
+            ]
+          ],
+          "size": [
+            24,
+            20
+          ]
+        },
+        "air": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 0,
+          "driftEnd": 0,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "air",
+          "name": "腾空侧踢",
+          "english": "JUMP SIDE KICK",
+          "startup": 6,
+          "active": 5,
+          "recovery": 20,
+          "damage": 60,
+          "reach": 55,
+          "hitstun": 17,
+          "blockstun": 12,
+          "push": 22,
+          "stop": 8,
+          "level": "high",
+          "path": [
+            [
+              40,
+              -46
+            ],
+            [
+              44,
+              -40
+            ],
+            [
+              46,
+              -34
+            ],
+            [
+              46,
+              -34
+            ],
+            [
+              44,
+              -34
+            ]
+          ],
+          "size": [
+            18,
+            20
+          ]
+        }
+      }
+    },
+    "sumi": {
+      "id": "sumi",
+      "name": "墨",
+      "english": "SUMI",
+      "style": "拳击 · 闪躲短打",
+      "description": "贴近半步，先手一瞬。",
+      "strength": "刺拳抢先 · 下潜腹击",
+      "weakness": "拳短，腹钩为中段，没有地面低段",
+      "hurtWidth": 28,
+      "bodyWidth": 30,
+      "speed": 1.95,
+      "retreat": 1.5,
+      "jumpSpeed": 2.35,
+      "moves": {
+        "jab": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "hand",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 0,
+          "driftEnd": 0,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "jab",
+          "name": "快刺拳",
+          "english": "SNAP JAB",
+          "startup": 4,
+          "active": 3,
+          "recovery": 12,
+          "damage": 27,
+          "reach": 48,
+          "hitstun": 9,
+          "blockstun": 6,
+          "push": 11,
+          "stop": 4,
+          "level": "mid",
+          "path": [
+            [
+              41,
+              -68
+            ],
+            [
+              41,
+              -68
+            ],
+            [
+              39,
+              -68
+            ]
+          ],
+          "size": [
+            14,
+            16
+          ]
+        },
+        "straight": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "hand",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 1.4,
+          "driftStart": 5,
+          "driftEnd": 7,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "straight",
+          "name": "滑步直拳",
+          "english": "DART CROSS",
+          "startup": 7,
+          "active": 3,
+          "recovery": 19,
+          "damage": 58,
+          "reach": 68,
+          "hitstun": 14,
+          "blockstun": 8,
+          "push": 20,
+          "stop": 6,
+          "level": "mid",
+          "path": [
+            [
+              30,
+              -67
+            ],
+            [
+              48,
+              -67
+            ],
+            [
+              60,
+              -67
+            ]
+          ],
+          "size": [
+            16,
+            18
+          ]
+        },
+        "upper": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "hand",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 0,
+          "driftEnd": 0,
+          "launch": -6.6,
+          "knockdown": 0,
+          "id": "upper",
+          "name": "短上勾",
+          "english": "SHORT UPPER",
+          "startup": 7,
+          "active": 5,
+          "recovery": 28,
+          "damage": 90,
+          "reach": 39,
+          "hitstun": 17,
+          "blockstun": 10,
+          "push": 17,
+          "stop": 9,
+          "level": "mid",
+          "path": [
+            [
+              28,
+              -70
+            ],
+            [
+              30,
+              -84
+            ],
+            [
+              29,
+              -99
+            ],
+            [
+              26,
+              -107
+            ],
+            [
+              24,
+              -107
+            ]
+          ],
+          "size": [
+            18,
+            20
+          ]
+        },
+        "sweep": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "hand",
+          "lowProfile": true,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 0,
+          "driftEnd": 0,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "sweep",
+          "name": "下潜腹钩",
+          "english": "DUCKING BODY HOOK",
+          "startup": 9,
+          "active": 4,
+          "recovery": 23,
+          "damage": 48,
+          "reach": 55,
+          "hitstun": 13,
+          "blockstun": 8,
+          "push": 18,
+          "stop": 6,
+          "level": "mid",
+          "path": [
+            [
+              26,
+              -40
+            ],
+            [
+              38,
+              -37
+            ],
+            [
+              46,
+              -34
+            ],
+            [
+              44,
+              -34
+            ]
+          ],
+          "size": [
+            18,
+            18
+          ]
+        },
+        "counter": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "hand",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": -2,
+          "driftStart": 1,
+          "driftEnd": 7,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "counter",
+          "name": "撤步抄钩",
+          "english": "RETREAT CHECK HOOK",
+          "startup": 18,
+          "active": 3,
+          "recovery": 34,
+          "damage": 72,
+          "reach": 80,
+          "hitstun": 15,
+          "blockstun": 9,
+          "push": 23,
+          "stop": 7,
+          "level": "mid",
+          "path": [
+            [
+              28,
+              -67
+            ],
+            [
+              50,
+              -67
+            ],
+            [
+              72,
+              -67
+            ]
+          ],
+          "size": [
+            16,
+            18
+          ]
+        },
+        "air": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "hand",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 0,
+          "driftEnd": 0,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "air",
+          "name": "腾空摆拳",
+          "english": "AIR HOOK",
+          "startup": 5,
+          "active": 5,
+          "recovery": 18,
+          "damage": 44,
+          "reach": 47,
+          "hitstun": 14,
+          "blockstun": 10,
+          "push": 18,
+          "stop": 6,
+          "level": "high",
+          "path": [
+            [
+              32,
+              -49
+            ],
+            [
+              36,
+              -43
+            ],
+            [
+              38,
+              -37
+            ],
+            [
+              38,
+              -37
+            ],
+            [
+              36,
+              -37
+            ]
+          ],
+          "size": [
+            18,
+            20
+          ]
+        }
+      }
+    },
+    "iwa": {
+      "id": "iwa",
+      "name": "岩",
+      "english": "IWA",
+      "style": "相扑 · 推掌突进",
+      "description": "沉腰开掌，以体势压住中距离。",
+      "strength": "长推掌 · 突进押击",
+      "weakness": "体型大，移动慢，重招收势明显",
+      "hurtWidth": 52,
+      "bodyWidth": 42,
+      "speed": 1.35,
+      "retreat": 1.05,
+      "jumpSpeed": 1.85,
+      "moves": {
+        "jab": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "hand",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 0,
+          "driftEnd": 0,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "jab",
+          "name": "张手",
+          "english": "HARITE",
+          "startup": 7,
+          "active": 3,
+          "recovery": 19,
+          "damage": 48,
+          "reach": 68,
+          "hitstun": 12,
+          "blockstun": 8,
+          "push": 19,
+          "stop": 7,
+          "level": "mid",
+          "path": [
+            [
+              39,
+              -64
+            ],
+            [
+              53,
+              -64
+            ],
+            [
+              58,
+              -64
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "straight": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "hand",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 1.2,
+          "driftStart": 8,
+          "driftEnd": 14,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "straight",
+          "name": "踏步推掌",
+          "english": "STEP PALM THRUST",
+          "startup": 15,
+          "active": 3,
+          "recovery": 34,
+          "damage": 105,
+          "reach": 94,
+          "hitstun": 19,
+          "blockstun": 11,
+          "push": 32,
+          "stop": 10,
+          "level": "mid",
+          "path": [
+            [
+              38,
+              -61
+            ],
+            [
+              63,
+              -61
+            ],
+            [
+              84,
+              -61
+            ]
+          ],
+          "size": [
+            20,
+            22
+          ]
+        },
+        "upper": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "hand",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 0,
+          "driftEnd": 0,
+          "launch": -7.2,
+          "knockdown": 0,
+          "id": "upper",
+          "name": "上挑掌",
+          "english": "RISING PALM",
+          "startup": 13,
+          "active": 5,
+          "recovery": 38,
+          "damage": 120,
+          "reach": 64,
+          "hitstun": 23,
+          "blockstun": 13,
+          "push": 25,
+          "stop": 12,
+          "level": "mid",
+          "path": [
+            [
+              32,
+              -68
+            ],
+            [
+              45,
+              -83
+            ],
+            [
+              53,
+              -98
+            ],
+            [
+              50,
+              -108
+            ],
+            [
+              46,
+              -108
+            ]
+          ],
+          "size": [
+            22,
+            22
+          ]
+        },
+        "sweep": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 0,
+          "driftEnd": 0,
+          "launch": 0,
+          "knockdown": 20,
+          "id": "sweep",
+          "name": "蹴返足扫",
+          "english": "INNER FOOT SWEEP",
+          "startup": 16,
+          "active": 4,
+          "recovery": 33,
+          "damage": 85,
+          "reach": 86,
+          "hitstun": 18,
+          "blockstun": 11,
+          "push": 27,
+          "stop": 9,
+          "level": "low",
+          "path": [
+            [
+              32,
+              -8
+            ],
+            [
+              50,
+              -8
+            ],
+            [
+              72,
+              -8
+            ],
+            [
+              76,
+              -8
+            ]
+          ],
+          "size": [
+            20,
+            18
+          ]
+        },
+        "counter": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "shoulder",
+          "lowProfile": false,
+          "hurt": {
+            "x": -26,
+            "y": -94,
+            "w": 90,
+            "h": 94
+          },
+          "hurtWindow": null,
+          "drift": 3,
+          "driftStart": 12,
+          "driftEnd": 28,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "counter",
+          "name": "突进押击",
+          "english": "RUSHING BODY PUSH",
+          "startup": 30,
+          "active": 4,
+          "recovery": 48,
+          "damage": 125,
+          "reach": 56,
+          "hitstun": 21,
+          "blockstun": 12,
+          "push": 36,
+          "stop": 12,
+          "level": "mid",
+          "path": [
+            [
+              30,
+              -58
+            ],
+            [
+              38,
+              -58
+            ],
+            [
+              42,
+              -58
+            ],
+            [
+              40,
+              -58
+            ]
+          ],
+          "size": [
+            28,
+            26
+          ]
+        },
+        "air": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "hand",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 0,
+          "driftEnd": 0,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "air",
+          "name": "腾空压掌",
+          "english": "AIR PALM PRESS",
+          "startup": 9,
+          "active": 5,
+          "recovery": 24,
+          "damage": 82,
+          "reach": 65,
+          "hitstun": 20,
+          "blockstun": 12,
+          "push": 27,
+          "stop": 10,
+          "level": "high",
+          "path": [
+            [
+              36,
+              -46
+            ],
+            [
+              47,
+              -40
+            ],
+            [
+              56,
+              -34
+            ],
+            [
+              56,
+              -34
+            ],
+            [
+              54,
+              -34
+            ]
+          ],
+          "size": [
+            18,
+            20
+          ]
+        }
+      }
+    }
+  }
+}

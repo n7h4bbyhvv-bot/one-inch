@@ -1,0 +1,22 @@
+{
+  "url": "http://localhost:4181/",
+  "passed": 14,
+  "checks": [
+    "V5.0 sumi, P1, dir1, wall=false: three actual taps, scaled damage, true chain and release",
+    "V5.0 sumi, P2, dir1, wall=false: three actual taps, scaled damage, true chain and release",
+    "V5.0 bo, P1, dir1, wall=false: three actual taps, scaled damage, true chain and release",
+    "V5.0 bo, P2, dir1, wall=false: three actual taps, scaled damage, true chain and release",
+    "V5.0 bo, P2, dir1, wall=true: three actual taps, scaled damage, true chain and release",
+    "V5.0 bo, P2, dir-1, wall=true: three actual taps, scaled damage, true chain and release",
+    "V5.0 block: no automatic chain or guard cancel",
+    "V5.0 whiff: no automatic chain or guard cancel",
+    "V5.0 held: no automatic chain or guard cancel",
+    "V5.0 real-time sumi: no stepping, three physical hit-confirm taps",
+    "V5.0 real-time bo: no stepping, three physical hit-confirm taps",
+    "V5.0 third-hit KO and Enter restart clear chain state and restore guard without changing roster",
+    "V5.0 musubi, P1, dir1, wall=false: three actual taps, scaled damage, true chain and release",
+    "V5.0 narrow chain hint, damage readout and guard timers fit without overflow"
+  ],
+  "errors": [],
+  "bundle": "./assets/index-dWKnAKl_.js"
+}

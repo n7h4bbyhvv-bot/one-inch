@@ -1,0 +1,14 @@
+{
+  "url": "http://localhost:4177/",
+  "passed": 6,
+  "checks": [
+    "musubi/straight: actual input, distinct throw, KO and Enter reset",
+    "musubi/counter: actual input, distinct throw, KO and Enter reset",
+    "bo/straight: actual input, distinct throw, KO and Enter reset",
+    "bo/counter: actual input, distinct throw, KO and Enter reset",
+    "actual K jab hits the extended shoe while J kick misses the body",
+    "actual rising shoulder retains body proportions in the final production renderer"
+  ],
+  "errors": [],
+  "bundle": "./assets/index-D_KHB3Jd.js"
+}

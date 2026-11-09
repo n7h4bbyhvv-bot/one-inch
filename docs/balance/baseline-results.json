@@ -1,0 +1,7589 @@
+{
+  "method": "Same delayed-observation Hard AI, 7 fixed seeds, both player slots; AI proxy, not human balance proof.",
+  "characters": {
+    "lie": {
+      "id": "lie",
+      "health": 1000,
+      "name": "烈",
+      "english": "LIE",
+      "style": "泰拳 · 肘膝压迫",
+      "description": "以膝截步，以肘收寸。",
+      "strength": "前蹬拦截 · 肘膝短打",
+      "weakness": "回撤慢，肘膝要近身，重腿收势长",
+      "speed": 1.55,
+      "retreat": 1.2,
+      "jumpSpeed": 2,
+      "hurtWidth": 30,
+      "bodyWidth": 30,
+      "moves": {
+        "jab": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "elbow",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 3,
+          "driftEnd": 7,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "jab",
+          "name": "短摆肘",
+          "english": "SHORT ELBOW",
+          "startup": 7,
+          "active": 3,
+          "recovery": 19,
+          "damage": 42,
+          "reach": 52,
+          "hitstun": 11,
+          "blockstun": 7,
+          "push": 15,
+          "stop": 5,
+          "level": "mid",
+          "path": [
+            [
+              43,
+              -64
+            ],
+            [
+              41,
+              -64
+            ],
+            [
+              43,
+              -64
+            ]
+          ],
+          "size": [
+            18,
+            18
+          ]
+        },
+        "straight": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 3,
+          "driftEnd": 11,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "straight",
+          "name": "前蹬",
+          "english": "TEEP",
+          "startup": 11,
+          "active": 3,
+          "recovery": 28,
+          "damage": 65,
+          "reach": 90,
+          "hitstun": 16,
+          "blockstun": 9,
+          "push": 34,
+          "stop": 8,
+          "level": "mid",
+          "path": [
+            [
+              28,
+              -64
+            ],
+            [
+              67,
+              -64
+            ],
+            [
+              80,
+              -64
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "upper": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "knee",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 1.7142857142857142,
+          "driftStart": 3,
+          "driftEnd": 10,
+          "launch": -6.6,
+          "knockdown": 0,
+          "id": "upper",
+          "name": "进步冲膝",
+          "english": "STEP KNEE",
+          "startup": 10,
+          "active": 4,
+          "recovery": 32,
+          "damage": 105,
+          "reach": 52,
+          "hitstun": 20,
+          "blockstun": 11,
+          "push": 22,
+          "stop": 10,
+          "level": "mid",
+          "path": [
+            [
+              28,
+              -55
+            ],
+            [
+              42,
+              -64
+            ],
+            [
+              40,
+              -72
+            ],
+            [
+              38,
+              -77
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "sweep": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 3,
+          "driftEnd": 13,
+          "launch": 0,
+          "knockdown": 16,
+          "id": "sweep",
+          "name": "低位胫扫",
+          "english": "LOW SHIN KICK",
+          "startup": 13,
+          "active": 4,
+          "recovery": 29,
+          "damage": 75,
+          "reach": 82,
+          "hitstun": 16,
+          "blockstun": 9,
+          "push": 15,
+          "stop": 8,
+          "level": "low",
+          "path": [
+            [
+              28,
+              -10
+            ],
+            [
+              50,
+              -10
+            ],
+            [
+              72,
+              -10
+            ],
+            [
+              72,
+              -10
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "counter": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "elbow",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": -0.5714285714285714,
+          "driftStart": 3,
+          "driftEnd": 17,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "counter",
+          "name": "退步横肘",
+          "english": "RETREAT ELBOW",
+          "startup": 17,
+          "active": 3,
+          "recovery": 34,
+          "damage": 95,
+          "reach": 66,
+          "hitstun": 20,
+          "blockstun": 11,
+          "push": 22,
+          "stop": 10,
+          "level": "mid",
+          "path": [
+            [
+              28,
+              -64
+            ],
+            [
+              50,
+              -64
+            ],
+            [
+              57,
+              -64
+            ]
+          ],
+          "size": [
+            18,
+            18
+          ]
+        },
+        "air": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "knee",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 3,
+          "driftEnd": 8,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "air",
+          "name": "飞膝",
+          "english": "FLYING KNEE",
+          "startup": 8,
+          "active": 4,
+          "recovery": 23,
+          "damage": 85,
+          "reach": 50,
+          "hitstun": 16,
+          "blockstun": 9,
+          "push": 15,
+          "stop": 8,
+          "level": "high",
+          "path": [
+            [
+              28,
+              -42
+            ],
+            [
+              34,
+              -38
+            ],
+            [
+              40,
+              -34
+            ],
+            [
+              40,
+              -30
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        }
+      }
+    },
+    "yue": {
+      "id": "yue",
+      "health": 1000,
+      "name": "岳",
+      "english": "YUE",
+      "style": "八极拳 · 进步肘靠",
+      "description": "进半步，发整劲。",
+      "strength": "进步顶肘 · 沉身贴靠",
+      "weakness": "进身暴露躯干，长收势需要判断",
+      "speed": 1.6,
+      "retreat": 1.25,
+      "jumpSpeed": 2,
+      "hurtWidth": 32,
+      "bodyWidth": 32,
+      "moves": {
+        "jab": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "hand",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 1.3333333333333333,
+          "driftStart": 3,
+          "driftEnd": 6,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "jab",
+          "name": "撑拳",
+          "english": "BRACING PUNCH",
+          "startup": 6,
+          "active": 3,
+          "recovery": 17,
+          "damage": 40,
+          "reach": 58,
+          "hitstun": 11,
+          "blockstun": 7,
+          "push": 10,
+          "stop": 5,
+          "level": "mid",
+          "path": [
+            [
+              48,
+              -64
+            ],
+            [
+              46,
+              -64
+            ],
+            [
+              48,
+              -64
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "straight": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "elbow",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 2.25,
+          "driftStart": 3,
+          "driftEnd": 11,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "straight",
+          "name": "进步顶肘",
+          "english": "ADVANCING ELBOW",
+          "startup": 11,
+          "active": 3,
+          "recovery": 28,
+          "damage": 85,
+          "reach": 54,
+          "hitstun": 16,
+          "blockstun": 9,
+          "push": 17,
+          "stop": 8,
+          "level": "mid",
+          "path": [
+            [
+              28,
+              -64
+            ],
+            [
+              41,
+              -64
+            ],
+            [
+              45,
+              -64
+            ]
+          ],
+          "size": [
+            18,
+            18
+          ]
+        },
+        "upper": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "elbow",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0.8571428571428571,
+          "driftStart": 3,
+          "driftEnd": 10,
+          "launch": -6.8,
+          "knockdown": 0,
+          "id": "upper",
+          "name": "提身挑肘",
+          "english": "RISING ELBOW",
+          "startup": 10,
+          "active": 4,
+          "recovery": 33,
+          "damage": 105,
+          "reach": 45,
+          "hitstun": 20,
+          "blockstun": 11,
+          "push": 22,
+          "stop": 10,
+          "level": "mid",
+          "path": [
+            [
+              26,
+              -60
+            ],
+            [
+              36,
+              -73
+            ],
+            [
+              34,
+              -87
+            ],
+            [
+              31,
+              -96
+            ]
+          ],
+          "size": [
+            18,
+            18
+          ]
+        },
+        "sweep": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0.4,
+          "driftStart": 3,
+          "driftEnd": 13,
+          "launch": 0,
+          "knockdown": 16,
+          "id": "sweep",
+          "name": "震脚截腿",
+          "english": "STAMP CHECK",
+          "startup": 13,
+          "active": 3,
+          "recovery": 28,
+          "damage": 65,
+          "reach": 75,
+          "hitstun": 16,
+          "blockstun": 9,
+          "push": 15,
+          "stop": 8,
+          "level": "low",
+          "path": [
+            [
+              28,
+              -10
+            ],
+            [
+              56,
+              -10
+            ],
+            [
+              65,
+              -10
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "counter": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "shoulder",
+          "lowProfile": false,
+          "hurt": {
+            "x": -22,
+            "y": -94,
+            "w": 83,
+            "h": 94
+          },
+          "hurtWindow": null,
+          "drift": 0.8,
+          "driftStart": 3,
+          "driftEnd": 18,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "counter",
+          "name": "回身贴靠",
+          "english": "TURNING BODY CHECK",
+          "startup": 18,
+          "active": 3,
+          "recovery": 36,
+          "damage": 110,
+          "reach": 66,
+          "hitstun": 20,
+          "blockstun": 11,
+          "push": 27,
+          "stop": 10,
+          "level": "mid",
+          "path": [
+            [
+              28,
+              -58
+            ],
+            [
+              48,
+              -58
+            ],
+            [
+              54,
+              -58
+            ]
+          ],
+          "size": [
+            24,
+            24
+          ]
+        },
+        "air": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "hand",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 3,
+          "driftEnd": 8,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "air",
+          "name": "腾空劈山掌",
+          "english": "AIR SPLITTING PALM",
+          "startup": 8,
+          "active": 4,
+          "recovery": 24,
+          "damage": 75,
+          "reach": 60,
+          "hitstun": 16,
+          "blockstun": 9,
+          "push": 15,
+          "stop": 8,
+          "level": "high",
+          "path": [
+            [
+              28,
+              -42
+            ],
+            [
+              39,
+              -38
+            ],
+            [
+              50,
+              -34
+            ],
+            [
+              50,
+              -30
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        }
+      }
+    },
+    "rin": {
+      "id": "rin",
+      "health": 1000,
+      "name": "凛",
+      "english": "RIN",
+      "style": "空手道 · 进退截击",
+      "description": "一线进退，一击即收。",
+      "strength": "追突惩罚 · 引步逆突",
+      "weakness": "持续压迫弱，突进挥空有破绽",
+      "speed": 1.85,
+      "retreat": 1.65,
+      "jumpSpeed": 2.25,
+      "hurtWidth": 28,
+      "bodyWidth": 30,
+      "moves": {
+        "jab": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "hand",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 3,
+          "driftEnd": 5,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "jab",
+          "name": "刻突",
+          "english": "KIZAMI ZUKI",
+          "startup": 5,
+          "active": 2,
+          "recovery": 16,
+          "damage": 33,
+          "reach": 58,
+          "hitstun": 11,
+          "blockstun": 7,
+          "push": 15,
+          "stop": 5,
+          "level": "mid",
+          "path": [
+            [
+              48,
+              -64
+            ],
+            [
+              48,
+              -64
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "straight": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "hand",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 1.7777777777777777,
+          "driftStart": 3,
+          "driftEnd": 12,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "straight",
+          "name": "追突",
+          "english": "OI ZUKI",
+          "startup": 12,
+          "active": 3,
+          "recovery": 29,
+          "damage": 88,
+          "reach": 78,
+          "hitstun": 16,
+          "blockstun": 9,
+          "push": 25,
+          "stop": 8,
+          "level": "mid",
+          "path": [
+            [
+              28,
+              -64
+            ],
+            [
+              58,
+              -64
+            ],
+            [
+              68,
+              -64
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "upper": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "hand",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 3,
+          "driftEnd": 8,
+          "launch": -6.8,
+          "knockdown": 0,
+          "id": "upper",
+          "name": "上扬里拳",
+          "english": "RISING BACKFIST",
+          "startup": 8,
+          "active": 4,
+          "recovery": 30,
+          "damage": 90,
+          "reach": 44,
+          "hitstun": 16,
+          "blockstun": 9,
+          "push": 22,
+          "stop": 8,
+          "level": "mid",
+          "path": [
+            [
+              26,
+              -60
+            ],
+            [
+              34,
+              -77
+            ],
+            [
+              32,
+              -95
+            ],
+            [
+              30,
+              -112
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "sweep": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 3,
+          "driftEnd": 12,
+          "launch": 0,
+          "knockdown": 16,
+          "id": "sweep",
+          "name": "足扫",
+          "english": "ASHI BARAI",
+          "startup": 12,
+          "active": 3,
+          "recovery": 27,
+          "damage": 58,
+          "reach": 72,
+          "hitstun": 11,
+          "blockstun": 7,
+          "push": 15,
+          "stop": 5,
+          "level": "low",
+          "path": [
+            [
+              28,
+              -10
+            ],
+            [
+              54,
+              -10
+            ],
+            [
+              62,
+              -10
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "counter": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "hand",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": -1.3846153846153846,
+          "driftStart": 3,
+          "driftEnd": 16,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "counter",
+          "name": "引步逆突",
+          "english": "RETREAT GYAKU ZUKI",
+          "startup": 16,
+          "active": 3,
+          "recovery": 36,
+          "damage": 95,
+          "reach": 90,
+          "hitstun": 20,
+          "blockstun": 11,
+          "push": 22,
+          "stop": 10,
+          "level": "mid",
+          "path": [
+            [
+              28,
+              -64
+            ],
+            [
+              67,
+              -64
+            ],
+            [
+              80,
+              -64
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "air": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 3,
+          "driftEnd": 7,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "air",
+          "name": "飞身前蹴",
+          "english": "AIR MAE GERI",
+          "startup": 7,
+          "active": 4,
+          "recovery": 22,
+          "damage": 65,
+          "reach": 62,
+          "hitstun": 16,
+          "blockstun": 9,
+          "push": 15,
+          "stop": 8,
+          "level": "high",
+          "path": [
+            [
+              28,
+              -42
+            ],
+            [
+              40,
+              -38
+            ],
+            [
+              52,
+              -34
+            ],
+            [
+              52,
+              -30
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        }
+      }
+    },
+    "arco": {
+      "id": "arco",
+      "health": 1000,
+      "name": "弧",
+      "english": "ARCO",
+      "style": "卡波耶拉 · 低姿旋踢",
+      "description": "以弧绕线，随步换势。",
+      "strength": "手撑旋踢 · 有限低姿闪避",
+      "weakness": "起手明显，伸腿仍暴露，旋踢收势长",
+      "speed": 1.8,
+      "retreat": 1.45,
+      "jumpSpeed": 2.35,
+      "hurtWidth": 28,
+      "bodyWidth": 30,
+      "moves": {
+        "jab": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 3,
+          "driftEnd": 8,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "jab",
+          "name": "半月前摆",
+          "english": "MEIA LUA DE FRENTE",
+          "startup": 8,
+          "active": 3,
+          "recovery": 20,
+          "damage": 38,
+          "reach": 64,
+          "hitstun": 11,
+          "blockstun": 7,
+          "push": 15,
+          "stop": 5,
+          "level": "mid",
+          "path": [
+            [
+              54,
+              -64
+            ],
+            [
+              52,
+              -64
+            ],
+            [
+              54,
+              -64
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "straight": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0.8,
+          "driftStart": 3,
+          "driftEnd": 13,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "straight",
+          "name": "正蹬",
+          "english": "BENCAO",
+          "startup": 13,
+          "active": 4,
+          "recovery": 30,
+          "damage": 78,
+          "reach": 88,
+          "hitstun": 16,
+          "blockstun": 9,
+          "push": 25,
+          "stop": 8,
+          "level": "mid",
+          "path": [
+            [
+              28,
+              -64
+            ],
+            [
+              53,
+              -64
+            ],
+            [
+              78,
+              -64
+            ],
+            [
+              78,
+              -64
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "upper": {
+          "kind": "strike",
+          "lowWindow": [
+            4,
+            10
+          ],
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": {
+            "x": -26,
+            "y": -122,
+            "w": 86,
+            "h": 122
+          },
+          "hurtWindow": [
+            12,
+            28
+          ],
+          "drift": 0,
+          "driftStart": 3,
+          "driftEnd": 12,
+          "launch": -6.8,
+          "knockdown": 0,
+          "id": "upper",
+          "name": "手撑倒踢",
+          "english": "SCORPION KICK",
+          "startup": 12,
+          "active": 4,
+          "recovery": 34,
+          "damage": 100,
+          "reach": 50,
+          "hitstun": 20,
+          "blockstun": 11,
+          "push": 22,
+          "stop": 10,
+          "level": "mid",
+          "path": [
+            [
+              26,
+              -60
+            ],
+            [
+              40,
+              -77
+            ],
+            [
+              38,
+              -95
+            ],
+            [
+              36,
+              -112
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "sweep": {
+          "kind": "strike",
+          "lowWindow": [
+            6,
+            19
+          ],
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 3,
+          "driftEnd": 15,
+          "launch": 0,
+          "knockdown": 16,
+          "id": "sweep",
+          "name": "贴地勾扫",
+          "english": "RASTEIRA",
+          "startup": 15,
+          "active": 4,
+          "recovery": 33,
+          "damage": 70,
+          "reach": 85,
+          "hitstun": 16,
+          "blockstun": 9,
+          "push": 15,
+          "stop": 8,
+          "level": "low",
+          "path": [
+            [
+              28,
+              -10
+            ],
+            [
+              52,
+              -10
+            ],
+            [
+              75,
+              -10
+            ],
+            [
+              75,
+              -10
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "counter": {
+          "kind": "strike",
+          "lowWindow": [
+            6,
+            18
+          ],
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": {
+            "x": -30,
+            "y": -94,
+            "w": 128,
+            "h": 94
+          },
+          "hurtWindow": [
+            22,
+            40
+          ],
+          "drift": -0.42105263157894735,
+          "driftStart": 3,
+          "driftEnd": 22,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "counter",
+          "name": "俯身旋踢",
+          "english": "MEIA LUA DE COMPASSO",
+          "startup": 22,
+          "active": 4,
+          "recovery": 40,
+          "damage": 108,
+          "reach": 98,
+          "hitstun": 20,
+          "blockstun": 11,
+          "push": 22,
+          "stop": 10,
+          "level": "mid",
+          "path": [
+            [
+              28,
+              -48
+            ],
+            [
+              60,
+              -51
+            ],
+            [
+              88,
+              -52
+            ],
+            [
+              86,
+              -52
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "air": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 3,
+          "driftEnd": 10,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "air",
+          "name": "腾空回旋",
+          "english": "AIR ARMADA",
+          "startup": 10,
+          "active": 5,
+          "recovery": 28,
+          "damage": 85,
+          "reach": 72,
+          "hitstun": 16,
+          "blockstun": 9,
+          "push": 15,
+          "stop": 8,
+          "level": "high",
+          "path": [
+            [
+              28,
+              -42
+            ],
+            [
+              41,
+              -39
+            ],
+            [
+              54,
+              -36
+            ],
+            [
+              62,
+              -33
+            ],
+            [
+              62,
+              -30
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        }
+      }
+    },
+    "qin": {
+      "id": "qin",
+      "health": 1000,
+      "name": "擒",
+      "english": "QIN",
+      "style": "散打 · 拳腿摔投",
+      "description": "拳腿开路，近身作决断。",
+      "strength": "侧踹接近 · 42px近身投",
+      "weakness": "投空破绽大，起跳退开抢先可反制",
+      "speed": 1.7,
+      "retreat": 1.25,
+      "jumpSpeed": 2.1,
+      "hurtWidth": 32,
+      "bodyWidth": 32,
+      "moves": {
+        "jab": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "hand",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 3,
+          "driftEnd": 6,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "jab",
+          "name": "迎面直拳",
+          "english": "INTERCEPT JAB",
+          "startup": 6,
+          "active": 3,
+          "recovery": 17,
+          "damage": 35,
+          "reach": 56,
+          "hitstun": 11,
+          "blockstun": 7,
+          "push": 15,
+          "stop": 5,
+          "level": "mid",
+          "path": [
+            [
+              46,
+              -64
+            ],
+            [
+              44,
+              -64
+            ],
+            [
+              46,
+              -64
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "straight": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 1.25,
+          "driftStart": 3,
+          "driftEnd": 11,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "straight",
+          "name": "垫步侧踹",
+          "english": "STEP SIDE KICK",
+          "startup": 11,
+          "active": 3,
+          "recovery": 27,
+          "damage": 72,
+          "reach": 82,
+          "hitstun": 16,
+          "blockstun": 9,
+          "push": 25,
+          "stop": 8,
+          "level": "mid",
+          "path": [
+            [
+              28,
+              -64
+            ],
+            [
+              61,
+              -64
+            ],
+            [
+              72,
+              -64
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "upper": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 3,
+          "driftEnd": 12,
+          "launch": -6.8,
+          "knockdown": 0,
+          "id": "upper",
+          "name": "高位摆腿",
+          "english": "RISING SWING KICK",
+          "startup": 12,
+          "active": 4,
+          "recovery": 34,
+          "damage": 100,
+          "reach": 56,
+          "hitstun": 20,
+          "blockstun": 11,
+          "push": 22,
+          "stop": 10,
+          "level": "mid",
+          "path": [
+            [
+              26,
+              -60
+            ],
+            [
+              46,
+              -77
+            ],
+            [
+              44,
+              -95
+            ],
+            [
+              42,
+              -112
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "sweep": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 3,
+          "driftEnd": 12,
+          "launch": 0,
+          "knockdown": 16,
+          "id": "sweep",
+          "name": "低扫截腿",
+          "english": "LOW CHECK",
+          "startup": 12,
+          "active": 4,
+          "recovery": 28,
+          "damage": 65,
+          "reach": 80,
+          "hitstun": 16,
+          "blockstun": 9,
+          "push": 15,
+          "stop": 8,
+          "level": "low",
+          "path": [
+            [
+              28,
+              -10
+            ],
+            [
+              49,
+              -10
+            ],
+            [
+              70,
+              -10
+            ],
+            [
+              70,
+              -10
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "counter": {
+          "kind": "throw",
+          "lowWindow": null,
+          "limb": "hand",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 3,
+          "driftEnd": 18,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "counter",
+          "name": "抱腰别摔",
+          "english": "BODY LOCK THROW",
+          "startup": 18,
+          "active": 2,
+          "recovery": 38,
+          "damage": 130,
+          "reach": 42,
+          "hitstun": 20,
+          "blockstun": 11,
+          "push": 22,
+          "stop": 10,
+          "level": "mid",
+          "path": [
+            [
+              28,
+              -64
+            ],
+            [
+              32,
+              -64
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "air": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 3,
+          "driftEnd": 8,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "air",
+          "name": "腾空劈腿",
+          "english": "AIR AXE KICK",
+          "startup": 8,
+          "active": 5,
+          "recovery": 24,
+          "damage": 70,
+          "reach": 60,
+          "hitstun": 16,
+          "blockstun": 9,
+          "push": 15,
+          "stop": 8,
+          "level": "high",
+          "path": [
+            [
+              28,
+              -42
+            ],
+            [
+              36,
+              -39
+            ],
+            [
+              45,
+              -36
+            ],
+            [
+              50,
+              -33
+            ],
+            [
+              50,
+              -30
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        }
+      }
+    },
+    "haku": {
+      "id": "haku",
+      "health": 1000,
+      "name": "白",
+      "english": "HAKU",
+      "style": "跆拳道 · 腿技控距",
+      "description": "以距离为尺，攻守留有余地。",
+      "strength": "提膝横踢 · 侧踹拦截",
+      "weakness": "抬腿与收膝有破绽，近身易被截断",
+      "hurtWidth": 28,
+      "bodyWidth": 30,
+      "speed": 1.65,
+      "retreat": 1.3,
+      "jumpSpeed": 2.15,
+      "moves": {
+        "jab": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 0,
+          "driftEnd": 0,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "jab",
+          "name": "前腿横踢",
+          "english": "LEAD ROUND KICK",
+          "startup": 5,
+          "active": 3,
+          "recovery": 13,
+          "damage": 35,
+          "reach": 55,
+          "hitstun": 11,
+          "blockstun": 7,
+          "push": 13,
+          "stop": 5,
+          "level": "mid",
+          "path": [
+            [
+              48,
+              -68
+            ],
+            [
+              48,
+              -68
+            ],
+            [
+              46,
+              -68
+            ]
+          ],
+          "size": [
+            14,
+            16
+          ]
+        },
+        "straight": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 1.8,
+          "driftStart": 6,
+          "driftEnd": 9,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "straight",
+          "name": "踏步侧踹",
+          "english": "STEP SIDE KICK",
+          "startup": 9,
+          "active": 3,
+          "recovery": 22,
+          "damage": 75,
+          "reach": 85,
+          "hitstun": 16,
+          "blockstun": 10,
+          "push": 25,
+          "stop": 8,
+          "level": "mid",
+          "path": [
+            [
+              38,
+              -66
+            ],
+            [
+              62,
+              -66
+            ],
+            [
+              77,
+              -66
+            ]
+          ],
+          "size": [
+            16,
+            18
+          ]
+        },
+        "upper": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 0,
+          "driftEnd": 0,
+          "launch": -7.1,
+          "knockdown": 0,
+          "id": "upper",
+          "name": "高位前踢",
+          "english": "RISING FRONT KICK",
+          "startup": 8,
+          "active": 5,
+          "recovery": 30,
+          "damage": 115,
+          "reach": 46,
+          "hitstun": 21,
+          "blockstun": 12,
+          "push": 20,
+          "stop": 11,
+          "level": "mid",
+          "path": [
+            [
+              34,
+              -70
+            ],
+            [
+              36,
+              -88
+            ],
+            [
+              34,
+              -105
+            ],
+            [
+              30,
+              -114
+            ],
+            [
+              28,
+              -114
+            ]
+          ],
+          "size": [
+            20,
+            22
+          ]
+        },
+        "sweep": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 0,
+          "driftEnd": 0,
+          "launch": 0,
+          "knockdown": 16,
+          "id": "sweep",
+          "name": "胫部截踢",
+          "english": "LOW CHECK KICK",
+          "startup": 11,
+          "active": 4,
+          "recovery": 25,
+          "damage": 65,
+          "reach": 82,
+          "hitstun": 16,
+          "blockstun": 10,
+          "push": 22,
+          "stop": 7,
+          "level": "low",
+          "path": [
+            [
+              33,
+              -10
+            ],
+            [
+              55,
+              -10
+            ],
+            [
+              72,
+              -10
+            ],
+            [
+              68,
+              -10
+            ]
+          ],
+          "size": [
+            20,
+            18
+          ]
+        },
+        "counter": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": -2,
+          "driftStart": 1,
+          "driftEnd": 7,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "counter",
+          "name": "转身后蹬",
+          "english": "TURNING BACK KICK",
+          "startup": 24,
+          "active": 4,
+          "recovery": 42,
+          "damage": 100,
+          "reach": 108,
+          "hitstun": 18,
+          "blockstun": 11,
+          "push": 32,
+          "stop": 10,
+          "level": "mid",
+          "path": [
+            [
+              40,
+              -48
+            ],
+            [
+              64,
+              -51
+            ],
+            [
+              86,
+              -52
+            ],
+            [
+              96,
+              -52
+            ]
+          ],
+          "size": [
+            24,
+            20
+          ]
+        },
+        "air": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 0,
+          "driftEnd": 0,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "air",
+          "name": "腾空侧踢",
+          "english": "JUMP SIDE KICK",
+          "startup": 6,
+          "active": 5,
+          "recovery": 20,
+          "damage": 60,
+          "reach": 55,
+          "hitstun": 17,
+          "blockstun": 12,
+          "push": 22,
+          "stop": 8,
+          "level": "high",
+          "path": [
+            [
+              40,
+              -46
+            ],
+            [
+              44,
+              -40
+            ],
+            [
+              46,
+              -34
+            ],
+            [
+              46,
+              -34
+            ],
+            [
+              44,
+              -34
+            ]
+          ],
+          "size": [
+            18,
+            20
+          ]
+        }
+      }
+    },
+    "sumi": {
+      "id": "sumi",
+      "health": 1000,
+      "name": "墨",
+      "english": "SUMI",
+      "style": "拳击 · 闪躲短打",
+      "description": "贴近半步，先手一瞬。",
+      "strength": "刺拳抢先 · 下潜腹击",
+      "weakness": "拳短，腹钩为中段，没有地面低段",
+      "hurtWidth": 28,
+      "bodyWidth": 30,
+      "speed": 1.95,
+      "retreat": 1.5,
+      "jumpSpeed": 2.35,
+      "moves": {
+        "jab": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "hand",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 0,
+          "driftEnd": 0,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "jab",
+          "name": "快刺拳",
+          "english": "SNAP JAB",
+          "startup": 4,
+          "active": 3,
+          "recovery": 12,
+          "damage": 27,
+          "reach": 48,
+          "hitstun": 9,
+          "blockstun": 6,
+          "push": 11,
+          "stop": 4,
+          "level": "mid",
+          "path": [
+            [
+              41,
+              -68
+            ],
+            [
+              41,
+              -68
+            ],
+            [
+              39,
+              -68
+            ]
+          ],
+          "size": [
+            14,
+            16
+          ]
+        },
+        "straight": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "hand",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 1.4,
+          "driftStart": 5,
+          "driftEnd": 7,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "straight",
+          "name": "滑步直拳",
+          "english": "DART CROSS",
+          "startup": 7,
+          "active": 3,
+          "recovery": 19,
+          "damage": 58,
+          "reach": 68,
+          "hitstun": 14,
+          "blockstun": 8,
+          "push": 20,
+          "stop": 6,
+          "level": "mid",
+          "path": [
+            [
+              30,
+              -67
+            ],
+            [
+              48,
+              -67
+            ],
+            [
+              60,
+              -67
+            ]
+          ],
+          "size": [
+            16,
+            18
+          ]
+        },
+        "upper": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "hand",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 0,
+          "driftEnd": 0,
+          "launch": -6.6,
+          "knockdown": 0,
+          "id": "upper",
+          "name": "短上勾",
+          "english": "SHORT UPPER",
+          "startup": 7,
+          "active": 5,
+          "recovery": 28,
+          "damage": 90,
+          "reach": 39,
+          "hitstun": 17,
+          "blockstun": 10,
+          "push": 17,
+          "stop": 9,
+          "level": "mid",
+          "path": [
+            [
+              28,
+              -70
+            ],
+            [
+              30,
+              -84
+            ],
+            [
+              29,
+              -99
+            ],
+            [
+              26,
+              -107
+            ],
+            [
+              24,
+              -107
+            ]
+          ],
+          "size": [
+            18,
+            20
+          ]
+        },
+        "sweep": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "hand",
+          "lowProfile": true,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 0,
+          "driftEnd": 0,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "sweep",
+          "name": "下潜腹钩",
+          "english": "DUCKING BODY HOOK",
+          "startup": 9,
+          "active": 4,
+          "recovery": 23,
+          "damage": 48,
+          "reach": 55,
+          "hitstun": 13,
+          "blockstun": 8,
+          "push": 18,
+          "stop": 6,
+          "level": "mid",
+          "path": [
+            [
+              26,
+              -40
+            ],
+            [
+              38,
+              -37
+            ],
+            [
+              46,
+              -34
+            ],
+            [
+              44,
+              -34
+            ]
+          ],
+          "size": [
+            18,
+            18
+          ]
+        },
+        "counter": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "hand",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": -2,
+          "driftStart": 1,
+          "driftEnd": 7,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "counter",
+          "name": "撤步抄钩",
+          "english": "RETREAT CHECK HOOK",
+          "startup": 18,
+          "active": 3,
+          "recovery": 34,
+          "damage": 72,
+          "reach": 80,
+          "hitstun": 15,
+          "blockstun": 9,
+          "push": 23,
+          "stop": 7,
+          "level": "mid",
+          "path": [
+            [
+              28,
+              -67
+            ],
+            [
+              50,
+              -67
+            ],
+            [
+              72,
+              -67
+            ]
+          ],
+          "size": [
+            16,
+            18
+          ]
+        },
+        "air": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "hand",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 0,
+          "driftEnd": 0,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "air",
+          "name": "腾空摆拳",
+          "english": "AIR HOOK",
+          "startup": 5,
+          "active": 5,
+          "recovery": 18,
+          "damage": 44,
+          "reach": 47,
+          "hitstun": 14,
+          "blockstun": 10,
+          "push": 18,
+          "stop": 6,
+          "level": "high",
+          "path": [
+            [
+              32,
+              -49
+            ],
+            [
+              36,
+              -43
+            ],
+            [
+              38,
+              -37
+            ],
+            [
+              38,
+              -37
+            ],
+            [
+              36,
+              -37
+            ]
+          ],
+          "size": [
+            18,
+            20
+          ]
+        }
+      }
+    },
+    "iwa": {
+      "id": "iwa",
+      "health": 1000,
+      "name": "岩",
+      "english": "IWA",
+      "style": "相扑 · 推掌突进",
+      "description": "沉腰开掌，以体势压住中距离。",
+      "strength": "长推掌 · 突进押击",
+      "weakness": "体型大，移动慢，重招收势明显",
+      "hurtWidth": 52,
+      "bodyWidth": 42,
+      "speed": 1.35,
+      "retreat": 1.05,
+      "jumpSpeed": 1.85,
+      "moves": {
+        "jab": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "hand",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 0,
+          "driftEnd": 0,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "jab",
+          "name": "张手",
+          "english": "HARITE",
+          "startup": 7,
+          "active": 3,
+          "recovery": 19,
+          "damage": 48,
+          "reach": 68,
+          "hitstun": 12,
+          "blockstun": 8,
+          "push": 19,
+          "stop": 7,
+          "level": "mid",
+          "path": [
+            [
+              39,
+              -64
+            ],
+            [
+              53,
+              -64
+            ],
+            [
+              58,
+              -64
+            ]
+          ],
+          "size": [
+            20,
+            20
+          ]
+        },
+        "straight": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "hand",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 1.2,
+          "driftStart": 8,
+          "driftEnd": 14,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "straight",
+          "name": "踏步推掌",
+          "english": "STEP PALM THRUST",
+          "startup": 15,
+          "active": 3,
+          "recovery": 34,
+          "damage": 105,
+          "reach": 94,
+          "hitstun": 19,
+          "blockstun": 11,
+          "push": 32,
+          "stop": 10,
+          "level": "mid",
+          "path": [
+            [
+              38,
+              -61
+            ],
+            [
+              63,
+              -61
+            ],
+            [
+              84,
+              -61
+            ]
+          ],
+          "size": [
+            20,
+            22
+          ]
+        },
+        "upper": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "hand",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 0,
+          "driftEnd": 0,
+          "launch": -7.2,
+          "knockdown": 0,
+          "id": "upper",
+          "name": "上挑掌",
+          "english": "RISING PALM",
+          "startup": 13,
+          "active": 5,
+          "recovery": 38,
+          "damage": 120,
+          "reach": 64,
+          "hitstun": 23,
+          "blockstun": 13,
+          "push": 25,
+          "stop": 12,
+          "level": "mid",
+          "path": [
+            [
+              32,
+              -68
+            ],
+            [
+              45,
+              -83
+            ],
+            [
+              53,
+              -98
+            ],
+            [
+              50,
+              -108
+            ],
+            [
+              46,
+              -108
+            ]
+          ],
+          "size": [
+            22,
+            22
+          ]
+        },
+        "sweep": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "foot",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 0,
+          "driftEnd": 0,
+          "launch": 0,
+          "knockdown": 20,
+          "id": "sweep",
+          "name": "蹴返足扫",
+          "english": "INNER FOOT SWEEP",
+          "startup": 16,
+          "active": 4,
+          "recovery": 33,
+          "damage": 85,
+          "reach": 86,
+          "hitstun": 18,
+          "blockstun": 11,
+          "push": 27,
+          "stop": 9,
+          "level": "low",
+          "path": [
+            [
+              32,
+              -8
+            ],
+            [
+              50,
+              -8
+            ],
+            [
+              72,
+              -8
+            ],
+            [
+              76,
+              -8
+            ]
+          ],
+          "size": [
+            20,
+            18
+          ]
+        },
+        "counter": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "shoulder",
+          "lowProfile": false,
+          "hurt": {
+            "x": -26,
+            "y": -94,
+            "w": 90,
+            "h": 94
+          },
+          "hurtWindow": null,
+          "drift": 3,
+          "driftStart": 12,
+          "driftEnd": 28,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "counter",
+          "name": "突进押击",
+          "english": "RUSHING BODY PUSH",
+          "startup": 30,
+          "active": 4,
+          "recovery": 48,
+          "damage": 125,
+          "reach": 56,
+          "hitstun": 21,
+          "blockstun": 12,
+          "push": 36,
+          "stop": 12,
+          "level": "mid",
+          "path": [
+            [
+              30,
+              -58
+            ],
+            [
+              38,
+              -58
+            ],
+            [
+              42,
+              -58
+            ],
+            [
+              40,
+              -58
+            ]
+          ],
+          "size": [
+            28,
+            26
+          ]
+        },
+        "air": {
+          "kind": "strike",
+          "lowWindow": null,
+          "limb": "hand",
+          "lowProfile": false,
+          "hurt": null,
+          "hurtWindow": null,
+          "drift": 0,
+          "driftStart": 0,
+          "driftEnd": 0,
+          "launch": 0,
+          "knockdown": 0,
+          "id": "air",
+          "name": "腾空压掌",
+          "english": "AIR PALM PRESS",
+          "startup": 9,
+          "active": 5,
+          "recovery": 24,
+          "damage": 82,
+          "reach": 65,
+          "hitstun": 20,
+          "blockstun": 12,
+          "push": 27,
+          "stop": 10,
+          "level": "high",
+          "path": [
+            [
+              36,
+              -46
+            ],
+            [
+              47,
+              -40
+            ],
+            [
+              56,
+              -34
+            ],
+            [
+              56,
+              -34
+            ],
+            [
+              54,
+              -34
+            ]
+          ],
+          "size": [
+            18,
+            20
+          ]
+        }
+      }
+    }
+  },
+  "rows": {
+    "haku": {
+      "wins": 62,
+      "draws": 0,
+      "losses": 36,
+      "rounds": 98,
+      "remaining": 0.226,
+      "score": 63.3
+    },
+    "sumi": {
+      "wins": 24,
+      "draws": 0,
+      "losses": 74,
+      "rounds": 98,
+      "remaining": 0.054,
+      "score": 24.5
+    },
+    "iwa": {
+      "wins": 14,
+      "draws": 0,
+      "losses": 84,
+      "rounds": 98,
+      "remaining": 0.026,
+      "score": 14.3
+    },
+    "lie": {
+      "wins": 80,
+      "draws": 0,
+      "losses": 18,
+      "rounds": 98,
+      "remaining": 0.36,
+      "score": 81.6
+    },
+    "yue": {
+      "wins": 24,
+      "draws": 0,
+      "losses": 74,
+      "rounds": 98,
+      "remaining": 0.065,
+      "score": 24.5
+    },
+    "rin": {
+      "wins": 84,
+      "draws": 0,
+      "losses": 14,
+      "rounds": 98,
+      "remaining": 0.372,
+      "score": 85.7
+    },
+    "arco": {
+      "wins": 40,
+      "draws": 2,
+      "losses": 56,
+      "rounds": 98,
+      "remaining": 0.126,
+      "score": 41.8
+    },
+    "qin": {
+      "wins": 62,
+      "draws": 2,
+      "losses": 34,
+      "rounds": 98,
+      "remaining": 0.271,
+      "score": 64.3
+    }
+  },
+  "matchups": [
+    {
+      "pair": [
+        "haku",
+        "sumi"
+      ],
+      "seed": 17,
+      "winner": 0,
+      "health": [
+        517,
+        0
+      ],
+      "time": 3943
+    },
+    {
+      "pair": [
+        "sumi",
+        "haku"
+      ],
+      "seed": 17,
+      "winner": 1,
+      "health": [
+        0,
+        517
+      ],
+      "time": 3943
+    },
+    {
+      "pair": [
+        "haku",
+        "sumi"
+      ],
+      "seed": 293,
+      "winner": 0,
+      "health": [
+        260,
+        0
+      ],
+      "time": 3225
+    },
+    {
+      "pair": [
+        "sumi",
+        "haku"
+      ],
+      "seed": 293,
+      "winner": 1,
+      "health": [
+        0,
+        260
+      ],
+      "time": 3225
+    },
+    {
+      "pair": [
+        "haku",
+        "sumi"
+      ],
+      "seed": 8249,
+      "winner": 0,
+      "health": [
+        561,
+        0
+      ],
+      "time": 3409
+    },
+    {
+      "pair": [
+        "sumi",
+        "haku"
+      ],
+      "seed": 8249,
+      "winner": 1,
+      "health": [
+        0,
+        561
+      ],
+      "time": 3409
+    },
+    {
+      "pair": [
+        "haku",
+        "sumi"
+      ],
+      "seed": 4127,
+      "winner": 0,
+      "health": [
+        512,
+        0
+      ],
+      "time": 4087
+    },
+    {
+      "pair": [
+        "sumi",
+        "haku"
+      ],
+      "seed": 4127,
+      "winner": 1,
+      "health": [
+        0,
+        512
+      ],
+      "time": 4087
+    },
+    {
+      "pair": [
+        "haku",
+        "sumi"
+      ],
+      "seed": 901,
+      "winner": 0,
+      "health": [
+        91,
+        0
+      ],
+      "time": 3497
+    },
+    {
+      "pair": [
+        "sumi",
+        "haku"
+      ],
+      "seed": 901,
+      "winner": 1,
+      "health": [
+        0,
+        91
+      ],
+      "time": 3497
+    },
+    {
+      "pair": [
+        "haku",
+        "sumi"
+      ],
+      "seed": 177013,
+      "winner": 0,
+      "health": [
+        413,
+        0
+      ],
+      "time": 3359
+    },
+    {
+      "pair": [
+        "sumi",
+        "haku"
+      ],
+      "seed": 177013,
+      "winner": 1,
+      "health": [
+        0,
+        413
+      ],
+      "time": 3359
+    },
+    {
+      "pair": [
+        "haku",
+        "sumi"
+      ],
+      "seed": 6821,
+      "winner": 0,
+      "health": [
+        533,
+        0
+      ],
+      "time": 3971
+    },
+    {
+      "pair": [
+        "sumi",
+        "haku"
+      ],
+      "seed": 6821,
+      "winner": 1,
+      "health": [
+        0,
+        533
+      ],
+      "time": 3971
+    },
+    {
+      "pair": [
+        "haku",
+        "iwa"
+      ],
+      "seed": 17,
+      "winner": 0,
+      "health": [
+        321,
+        0
+      ],
+      "time": 4413
+    },
+    {
+      "pair": [
+        "iwa",
+        "haku"
+      ],
+      "seed": 17,
+      "winner": 1,
+      "health": [
+        0,
+        321
+      ],
+      "time": 4413
+    },
+    {
+      "pair": [
+        "haku",
+        "iwa"
+      ],
+      "seed": 293,
+      "winner": 0,
+      "health": [
+        314,
+        0
+      ],
+      "time": 4316
+    },
+    {
+      "pair": [
+        "iwa",
+        "haku"
+      ],
+      "seed": 293,
+      "winner": 1,
+      "health": [
+        0,
+        314
+      ],
+      "time": 4316
+    },
+    {
+      "pair": [
+        "haku",
+        "iwa"
+      ],
+      "seed": 8249,
+      "winner": 0,
+      "health": [
+        255,
+        0
+      ],
+      "time": 4346
+    },
+    {
+      "pair": [
+        "iwa",
+        "haku"
+      ],
+      "seed": 8249,
+      "winner": 1,
+      "health": [
+        0,
+        255
+      ],
+      "time": 4346
+    },
+    {
+      "pair": [
+        "haku",
+        "iwa"
+      ],
+      "seed": 4127,
+      "winner": 0,
+      "health": [
+        630,
+        0
+      ],
+      "time": 4493
+    },
+    {
+      "pair": [
+        "iwa",
+        "haku"
+      ],
+      "seed": 4127,
+      "winner": 1,
+      "health": [
+        0,
+        630
+      ],
+      "time": 4493
+    },
+    {
+      "pair": [
+        "haku",
+        "iwa"
+      ],
+      "seed": 901,
+      "winner": 0,
+      "health": [
+        918,
+        0
+      ],
+      "time": 4587
+    },
+    {
+      "pair": [
+        "iwa",
+        "haku"
+      ],
+      "seed": 901,
+      "winner": 1,
+      "health": [
+        0,
+        918
+      ],
+      "time": 4587
+    },
+    {
+      "pair": [
+        "haku",
+        "iwa"
+      ],
+      "seed": 177013,
+      "winner": 0,
+      "health": [
+        754,
+        0
+      ],
+      "time": 4341
+    },
+    {
+      "pair": [
+        "iwa",
+        "haku"
+      ],
+      "seed": 177013,
+      "winner": 1,
+      "health": [
+        0,
+        754
+      ],
+      "time": 4341
+    },
+    {
+      "pair": [
+        "haku",
+        "iwa"
+      ],
+      "seed": 6821,
+      "winner": 0,
+      "health": [
+        369,
+        0
+      ],
+      "time": 4302
+    },
+    {
+      "pair": [
+        "iwa",
+        "haku"
+      ],
+      "seed": 6821,
+      "winner": 1,
+      "health": [
+        0,
+        369
+      ],
+      "time": 4302
+    },
+    {
+      "pair": [
+        "haku",
+        "lie"
+      ],
+      "seed": 17,
+      "winner": 0,
+      "health": [
+        263,
+        0
+      ],
+      "time": 3914
+    },
+    {
+      "pair": [
+        "lie",
+        "haku"
+      ],
+      "seed": 17,
+      "winner": 1,
+      "health": [
+        0,
+        263
+      ],
+      "time": 3914
+    },
+    {
+      "pair": [
+        "haku",
+        "lie"
+      ],
+      "seed": 293,
+      "winner": 1,
+      "health": [
+        0,
+        305
+      ],
+      "time": 4071
+    },
+    {
+      "pair": [
+        "lie",
+        "haku"
+      ],
+      "seed": 293,
+      "winner": 0,
+      "health": [
+        305,
+        0
+      ],
+      "time": 4071
+    },
+    {
+      "pair": [
+        "haku",
+        "lie"
+      ],
+      "seed": 8249,
+      "winner": 1,
+      "health": [
+        0,
+        572
+      ],
+      "time": 4129
+    },
+    {
+      "pair": [
+        "lie",
+        "haku"
+      ],
+      "seed": 8249,
+      "winner": 0,
+      "health": [
+        572,
+        0
+      ],
+      "time": 4129
+    },
+    {
+      "pair": [
+        "haku",
+        "lie"
+      ],
+      "seed": 4127,
+      "winner": 1,
+      "health": [
+        0,
+        53
+      ],
+      "time": 3572
+    },
+    {
+      "pair": [
+        "lie",
+        "haku"
+      ],
+      "seed": 4127,
+      "winner": 0,
+      "health": [
+        53,
+        0
+      ],
+      "time": 3572
+    },
+    {
+      "pair": [
+        "haku",
+        "lie"
+      ],
+      "seed": 901,
+      "winner": 0,
+      "health": [
+        54,
+        0
+      ],
+      "time": 3874
+    },
+    {
+      "pair": [
+        "lie",
+        "haku"
+      ],
+      "seed": 901,
+      "winner": 1,
+      "health": [
+        0,
+        54
+      ],
+      "time": 3874
+    },
+    {
+      "pair": [
+        "haku",
+        "lie"
+      ],
+      "seed": 177013,
+      "winner": 1,
+      "health": [
+        0,
+        839
+      ],
+      "time": 4095
+    },
+    {
+      "pair": [
+        "lie",
+        "haku"
+      ],
+      "seed": 177013,
+      "winner": 0,
+      "health": [
+        839,
+        0
+      ],
+      "time": 4095
+    },
+    {
+      "pair": [
+        "haku",
+        "lie"
+      ],
+      "seed": 6821,
+      "winner": 1,
+      "health": [
+        0,
+        121
+      ],
+      "time": 3737
+    },
+    {
+      "pair": [
+        "lie",
+        "haku"
+      ],
+      "seed": 6821,
+      "winner": 0,
+      "health": [
+        121,
+        0
+      ],
+      "time": 3737
+    },
+    {
+      "pair": [
+        "haku",
+        "yue"
+      ],
+      "seed": 17,
+      "winner": 0,
+      "health": [
+        341,
+        0
+      ],
+      "time": 3627
+    },
+    {
+      "pair": [
+        "yue",
+        "haku"
+      ],
+      "seed": 17,
+      "winner": 1,
+      "health": [
+        0,
+        341
+      ],
+      "time": 3627
+    },
+    {
+      "pair": [
+        "haku",
+        "yue"
+      ],
+      "seed": 293,
+      "winner": 0,
+      "health": [
+        745,
+        0
+      ],
+      "time": 4417
+    },
+    {
+      "pair": [
+        "yue",
+        "haku"
+      ],
+      "seed": 293,
+      "winner": 1,
+      "health": [
+        0,
+        745
+      ],
+      "time": 4417
+    },
+    {
+      "pair": [
+        "haku",
+        "yue"
+      ],
+      "seed": 8249,
+      "winner": 0,
+      "health": [
+        346,
+        0
+      ],
+      "time": 3767
+    },
+    {
+      "pair": [
+        "yue",
+        "haku"
+      ],
+      "seed": 8249,
+      "winner": 1,
+      "health": [
+        0,
+        346
+      ],
+      "time": 3767
+    },
+    {
+      "pair": [
+        "haku",
+        "yue"
+      ],
+      "seed": 4127,
+      "winner": 0,
+      "health": [
+        97,
+        0
+      ],
+      "time": 3784
+    },
+    {
+      "pair": [
+        "yue",
+        "haku"
+      ],
+      "seed": 4127,
+      "winner": 1,
+      "health": [
+        0,
+        97
+      ],
+      "time": 3784
+    },
+    {
+      "pair": [
+        "haku",
+        "yue"
+      ],
+      "seed": 901,
+      "winner": 0,
+      "health": [
+        578,
+        0
+      ],
+      "time": 4026
+    },
+    {
+      "pair": [
+        "yue",
+        "haku"
+      ],
+      "seed": 901,
+      "winner": 1,
+      "health": [
+        0,
+        578
+      ],
+      "time": 4026
+    },
+    {
+      "pair": [
+        "haku",
+        "yue"
+      ],
+      "seed": 177013,
+      "winner": 0,
+      "health": [
+        619,
+        0
+      ],
+      "time": 3862
+    },
+    {
+      "pair": [
+        "yue",
+        "haku"
+      ],
+      "seed": 177013,
+      "winner": 1,
+      "health": [
+        0,
+        619
+      ],
+      "time": 3862
+    },
+    {
+      "pair": [
+        "haku",
+        "yue"
+      ],
+      "seed": 6821,
+      "winner": 0,
+      "health": [
+        282,
+        0
+      ],
+      "time": 3857
+    },
+    {
+      "pair": [
+        "yue",
+        "haku"
+      ],
+      "seed": 6821,
+      "winner": 1,
+      "health": [
+        0,
+        282
+      ],
+      "time": 3857
+    },
+    {
+      "pair": [
+        "haku",
+        "rin"
+      ],
+      "seed": 17,
+      "winner": 1,
+      "health": [
+        0,
+        124
+      ],
+      "time": 3818
+    },
+    {
+      "pair": [
+        "rin",
+        "haku"
+      ],
+      "seed": 17,
+      "winner": 0,
+      "health": [
+        124,
+        0
+      ],
+      "time": 3818
+    },
+    {
+      "pair": [
+        "haku",
+        "rin"
+      ],
+      "seed": 293,
+      "winner": 0,
+      "health": [
+        166,
+        0
+      ],
+      "time": 3970
+    },
+    {
+      "pair": [
+        "rin",
+        "haku"
+      ],
+      "seed": 293,
+      "winner": 1,
+      "health": [
+        0,
+        166
+      ],
+      "time": 3970
+    },
+    {
+      "pair": [
+        "haku",
+        "rin"
+      ],
+      "seed": 8249,
+      "winner": 1,
+      "health": [
+        0,
+        603
+      ],
+      "time": 4557
+    },
+    {
+      "pair": [
+        "rin",
+        "haku"
+      ],
+      "seed": 8249,
+      "winner": 0,
+      "health": [
+        603,
+        0
+      ],
+      "time": 4557
+    },
+    {
+      "pair": [
+        "haku",
+        "rin"
+      ],
+      "seed": 4127,
+      "winner": 1,
+      "health": [
+        0,
+        346
+      ],
+      "time": 4348
+    },
+    {
+      "pair": [
+        "rin",
+        "haku"
+      ],
+      "seed": 4127,
+      "winner": 0,
+      "health": [
+        346,
+        0
+      ],
+      "time": 4348
+    },
+    {
+      "pair": [
+        "haku",
+        "rin"
+      ],
+      "seed": 901,
+      "winner": 1,
+      "health": [
+        0,
+        139
+      ],
+      "time": 4083
+    },
+    {
+      "pair": [
+        "rin",
+        "haku"
+      ],
+      "seed": 901,
+      "winner": 0,
+      "health": [
+        139,
+        0
+      ],
+      "time": 4083
+    },
+    {
+      "pair": [
+        "haku",
+        "rin"
+      ],
+      "seed": 177013,
+      "winner": 1,
+      "health": [
+        0,
+        228
+      ],
+      "time": 3962
+    },
+    {
+      "pair": [
+        "rin",
+        "haku"
+      ],
+      "seed": 177013,
+      "winner": 0,
+      "health": [
+        228,
+        0
+      ],
+      "time": 3962
+    },
+    {
+      "pair": [
+        "haku",
+        "rin"
+      ],
+      "seed": 6821,
+      "winner": 1,
+      "health": [
+        0,
+        521
+      ],
+      "time": 4255
+    },
+    {
+      "pair": [
+        "rin",
+        "haku"
+      ],
+      "seed": 6821,
+      "winner": 0,
+      "health": [
+        521,
+        0
+      ],
+      "time": 4255
+    },
+    {
+      "pair": [
+        "haku",
+        "arco"
+      ],
+      "seed": 17,
+      "winner": 0,
+      "health": [
+        324,
+        0
+      ],
+      "time": 3727
+    },
+    {
+      "pair": [
+        "arco",
+        "haku"
+      ],
+      "seed": 17,
+      "winner": 1,
+      "health": [
+        0,
+        324
+      ],
+      "time": 3727
+    },
+    {
+      "pair": [
+        "haku",
+        "arco"
+      ],
+      "seed": 293,
+      "winner": 0,
+      "health": [
+        50,
+        0
+      ],
+      "time": 3480
+    },
+    {
+      "pair": [
+        "arco",
+        "haku"
+      ],
+      "seed": 293,
+      "winner": 1,
+      "health": [
+        0,
+        50
+      ],
+      "time": 3480
+    },
+    {
+      "pair": [
+        "haku",
+        "arco"
+      ],
+      "seed": 8249,
+      "winner": 1,
+      "health": [
+        0,
+        625
+      ],
+      "time": 4374
+    },
+    {
+      "pair": [
+        "arco",
+        "haku"
+      ],
+      "seed": 8249,
+      "winner": 0,
+      "health": [
+        625,
+        0
+      ],
+      "time": 4374
+    },
+    {
+      "pair": [
+        "haku",
+        "arco"
+      ],
+      "seed": 4127,
+      "winner": 1,
+      "health": [
+        0,
+        171
+      ],
+      "time": 4125
+    },
+    {
+      "pair": [
+        "arco",
+        "haku"
+      ],
+      "seed": 4127,
+      "winner": 0,
+      "health": [
+        185,
+        0
+      ],
+      "time": 3914
+    },
+    {
+      "pair": [
+        "haku",
+        "arco"
+      ],
+      "seed": 901,
+      "winner": 1,
+      "health": [
+        0,
+        408
+      ],
+      "time": 4135
+    },
+    {
+      "pair": [
+        "arco",
+        "haku"
+      ],
+      "seed": 901,
+      "winner": 0,
+      "health": [
+        408,
+        0
+      ],
+      "time": 4135
+    },
+    {
+      "pair": [
+        "haku",
+        "arco"
+      ],
+      "seed": 177013,
+      "winner": 1,
+      "health": [
+        0,
+        138
+      ],
+      "time": 3840
+    },
+    {
+      "pair": [
+        "arco",
+        "haku"
+      ],
+      "seed": 177013,
+      "winner": 0,
+      "health": [
+        138,
+        0
+      ],
+      "time": 3840
+    },
+    {
+      "pair": [
+        "haku",
+        "arco"
+      ],
+      "seed": 6821,
+      "winner": 1,
+      "health": [
+        0,
+        127
+      ],
+      "time": 3557
+    },
+    {
+      "pair": [
+        "arco",
+        "haku"
+      ],
+      "seed": 6821,
+      "winner": 0,
+      "health": [
+        127,
+        0
+      ],
+      "time": 3557
+    },
+    {
+      "pair": [
+        "haku",
+        "qin"
+      ],
+      "seed": 17,
+      "winner": 0,
+      "health": [
+        121,
+        0
+      ],
+      "time": 3919
+    },
+    {
+      "pair": [
+        "qin",
+        "haku"
+      ],
+      "seed": 17,
+      "winner": 1,
+      "health": [
+        0,
+        121
+      ],
+      "time": 3919
+    },
+    {
+      "pair": [
+        "haku",
+        "qin"
+      ],
+      "seed": 293,
+      "winner": 0,
+      "health": [
+        86,
+        0
+      ],
+      "time": 3547
+    },
+    {
+      "pair": [
+        "qin",
+        "haku"
+      ],
+      "seed": 293,
+      "winner": 1,
+      "health": [
+        0,
+        86
+      ],
+      "time": 3547
+    },
+    {
+      "pair": [
+        "haku",
+        "qin"
+      ],
+      "seed": 8249,
+      "winner": 1,
+      "health": [
+        0,
+        179
+      ],
+      "time": 4194
+    },
+    {
+      "pair": [
+        "qin",
+        "haku"
+      ],
+      "seed": 8249,
+      "winner": 0,
+      "health": [
+        179,
+        0
+      ],
+      "time": 4194
+    },
+    {
+      "pair": [
+        "haku",
+        "qin"
+      ],
+      "seed": 4127,
+      "winner": 1,
+      "health": [
+        0,
+        70
+      ],
+      "time": 3916
+    },
+    {
+      "pair": [
+        "qin",
+        "haku"
+      ],
+      "seed": 4127,
+      "winner": 0,
+      "health": [
+        70,
+        0
+      ],
+      "time": 3916
+    },
+    {
+      "pair": [
+        "haku",
+        "qin"
+      ],
+      "seed": 901,
+      "winner": 0,
+      "health": [
+        142,
+        0
+      ],
+      "time": 4050
+    },
+    {
+      "pair": [
+        "qin",
+        "haku"
+      ],
+      "seed": 901,
+      "winner": 1,
+      "health": [
+        0,
+        142
+      ],
+      "time": 4050
+    },
+    {
+      "pair": [
+        "haku",
+        "qin"
+      ],
+      "seed": 177013,
+      "winner": 0,
+      "health": [
+        300,
+        0
+      ],
+      "time": 3938
+    },
+    {
+      "pair": [
+        "qin",
+        "haku"
+      ],
+      "seed": 177013,
+      "winner": 1,
+      "health": [
+        0,
+        300
+      ],
+      "time": 3938
+    },
+    {
+      "pair": [
+        "haku",
+        "qin"
+      ],
+      "seed": 6821,
+      "winner": 0,
+      "health": [
+        124,
+        0
+      ],
+      "time": 3861
+    },
+    {
+      "pair": [
+        "qin",
+        "haku"
+      ],
+      "seed": 6821,
+      "winner": 1,
+      "health": [
+        0,
+        124
+      ],
+      "time": 3861
+    },
+    {
+      "pair": [
+        "sumi",
+        "iwa"
+      ],
+      "seed": 17,
+      "winner": 0,
+      "health": [
+        306,
+        0
+      ],
+      "time": 3855
+    },
+    {
+      "pair": [
+        "iwa",
+        "sumi"
+      ],
+      "seed": 17,
+      "winner": 1,
+      "health": [
+        0,
+        306
+      ],
+      "time": 3855
+    },
+    {
+      "pair": [
+        "sumi",
+        "iwa"
+      ],
+      "seed": 293,
+      "winner": 0,
+      "health": [
+        210,
+        0
+      ],
+      "time": 4185
+    },
+    {
+      "pair": [
+        "iwa",
+        "sumi"
+      ],
+      "seed": 293,
+      "winner": 1,
+      "health": [
+        0,
+        210
+      ],
+      "time": 4185
+    },
+    {
+      "pair": [
+        "sumi",
+        "iwa"
+      ],
+      "seed": 8249,
+      "winner": 0,
+      "health": [
+        33,
+        0
+      ],
+      "time": 3828
+    },
+    {
+      "pair": [
+        "iwa",
+        "sumi"
+      ],
+      "seed": 8249,
+      "winner": 1,
+      "health": [
+        0,
+        33
+      ],
+      "time": 3828
+    },
+    {
+      "pair": [
+        "sumi",
+        "iwa"
+      ],
+      "seed": 4127,
+      "winner": 1,
+      "health": [
+        0,
+        296
+      ],
+      "time": 3873
+    },
+    {
+      "pair": [
+        "iwa",
+        "sumi"
+      ],
+      "seed": 4127,
+      "winner": 0,
+      "health": [
+        296,
+        0
+      ],
+      "time": 3873
+    },
+    {
+      "pair": [
+        "sumi",
+        "iwa"
+      ],
+      "seed": 901,
+      "winner": 0,
+      "health": [
+        256,
+        0
+      ],
+      "time": 4033
+    },
+    {
+      "pair": [
+        "iwa",
+        "sumi"
+      ],
+      "seed": 901,
+      "winner": 1,
+      "health": [
+        0,
+        256
+      ],
+      "time": 4033
+    },
+    {
+      "pair": [
+        "sumi",
+        "iwa"
+      ],
+      "seed": 177013,
+      "winner": 0,
+      "health": [
+        41,
+        0
+      ],
+      "time": 3862
+    },
+    {
+      "pair": [
+        "iwa",
+        "sumi"
+      ],
+      "seed": 177013,
+      "winner": 1,
+      "health": [
+        0,
+        41
+      ],
+      "time": 3862
+    },
+    {
+      "pair": [
+        "sumi",
+        "iwa"
+      ],
+      "seed": 6821,
+      "winner": 1,
+      "health": [
+        0,
+        197
+      ],
+      "time": 3787
+    },
+    {
+      "pair": [
+        "iwa",
+        "sumi"
+      ],
+      "seed": 6821,
+      "winner": 0,
+      "health": [
+        197,
+        0
+      ],
+      "time": 3787
+    },
+    {
+      "pair": [
+        "sumi",
+        "lie"
+      ],
+      "seed": 17,
+      "winner": 1,
+      "health": [
+        0,
+        545
+      ],
+      "time": 4128
+    },
+    {
+      "pair": [
+        "lie",
+        "sumi"
+      ],
+      "seed": 17,
+      "winner": 0,
+      "health": [
+        545,
+        0
+      ],
+      "time": 4128
+    },
+    {
+      "pair": [
+        "sumi",
+        "lie"
+      ],
+      "seed": 293,
+      "winner": 1,
+      "health": [
+        0,
+        183
+      ],
+      "time": 3306
+    },
+    {
+      "pair": [
+        "lie",
+        "sumi"
+      ],
+      "seed": 293,
+      "winner": 0,
+      "health": [
+        183,
+        0
+      ],
+      "time": 3306
+    },
+    {
+      "pair": [
+        "sumi",
+        "lie"
+      ],
+      "seed": 8249,
+      "winner": 1,
+      "health": [
+        0,
+        385
+      ],
+      "time": 3943
+    },
+    {
+      "pair": [
+        "lie",
+        "sumi"
+      ],
+      "seed": 8249,
+      "winner": 0,
+      "health": [
+        385,
+        0
+      ],
+      "time": 3943
+    },
+    {
+      "pair": [
+        "sumi",
+        "lie"
+      ],
+      "seed": 4127,
+      "winner": 1,
+      "health": [
+        0,
+        668
+      ],
+      "time": 4133
+    },
+    {
+      "pair": [
+        "lie",
+        "sumi"
+      ],
+      "seed": 4127,
+      "winner": 0,
+      "health": [
+        668,
+        0
+      ],
+      "time": 4133
+    },
+    {
+      "pair": [
+        "sumi",
+        "lie"
+      ],
+      "seed": 901,
+      "winner": 1,
+      "health": [
+        0,
+        434
+      ],
+      "time": 3831
+    },
+    {
+      "pair": [
+        "lie",
+        "sumi"
+      ],
+      "seed": 901,
+      "winner": 0,
+      "health": [
+        434,
+        0
+      ],
+      "time": 3831
+    },
+    {
+      "pair": [
+        "sumi",
+        "lie"
+      ],
+      "seed": 177013,
+      "winner": 1,
+      "health": [
+        0,
+        463
+      ],
+      "time": 3638
+    },
+    {
+      "pair": [
+        "lie",
+        "sumi"
+      ],
+      "seed": 177013,
+      "winner": 0,
+      "health": [
+        463,
+        0
+      ],
+      "time": 3638
+    },
+    {
+      "pair": [
+        "sumi",
+        "lie"
+      ],
+      "seed": 6821,
+      "winner": 1,
+      "health": [
+        0,
+        167
+      ],
+      "time": 3868
+    },
+    {
+      "pair": [
+        "lie",
+        "sumi"
+      ],
+      "seed": 6821,
+      "winner": 0,
+      "health": [
+        167,
+        0
+      ],
+      "time": 3868
+    },
+    {
+      "pair": [
+        "sumi",
+        "yue"
+      ],
+      "seed": 17,
+      "winner": 0,
+      "health": [
+        108,
+        0
+      ],
+      "time": 4117
+    },
+    {
+      "pair": [
+        "yue",
+        "sumi"
+      ],
+      "seed": 17,
+      "winner": 1,
+      "health": [
+        0,
+        108
+      ],
+      "time": 4117
+    },
+    {
+      "pair": [
+        "sumi",
+        "yue"
+      ],
+      "seed": 293,
+      "winner": 1,
+      "health": [
+        0,
+        149
+      ],
+      "time": 4219
+    },
+    {
+      "pair": [
+        "yue",
+        "sumi"
+      ],
+      "seed": 293,
+      "winner": 0,
+      "health": [
+        149,
+        0
+      ],
+      "time": 4219
+    },
+    {
+      "pair": [
+        "sumi",
+        "yue"
+      ],
+      "seed": 8249,
+      "winner": 0,
+      "health": [
+        522,
+        0
+      ],
+      "time": 4291
+    },
+    {
+      "pair": [
+        "yue",
+        "sumi"
+      ],
+      "seed": 8249,
+      "winner": 1,
+      "health": [
+        0,
+        522
+      ],
+      "time": 4291
+    },
+    {
+      "pair": [
+        "sumi",
+        "yue"
+      ],
+      "seed": 4127,
+      "winner": 1,
+      "health": [
+        0,
+        43
+      ],
+      "time": 4332
+    },
+    {
+      "pair": [
+        "yue",
+        "sumi"
+      ],
+      "seed": 4127,
+      "winner": 0,
+      "health": [
+        43,
+        0
+      ],
+      "time": 4332
+    },
+    {
+      "pair": [
+        "sumi",
+        "yue"
+      ],
+      "seed": 901,
+      "winner": 0,
+      "health": [
+        428,
+        0
+      ],
+      "time": 3946
+    },
+    {
+      "pair": [
+        "yue",
+        "sumi"
+      ],
+      "seed": 901,
+      "winner": 1,
+      "health": [
+        0,
+        428
+      ],
+      "time": 3946
+    },
+    {
+      "pair": [
+        "sumi",
+        "yue"
+      ],
+      "seed": 177013,
+      "winner": 0,
+      "health": [
+        361,
+        0
+      ],
+      "time": 3899
+    },
+    {
+      "pair": [
+        "yue",
+        "sumi"
+      ],
+      "seed": 177013,
+      "winner": 1,
+      "health": [
+        0,
+        279
+      ],
+      "time": 4328
+    },
+    {
+      "pair": [
+        "sumi",
+        "yue"
+      ],
+      "seed": 6821,
+      "winner": 0,
+      "health": [
+        151,
+        0
+      ],
+      "time": 3780
+    },
+    {
+      "pair": [
+        "yue",
+        "sumi"
+      ],
+      "seed": 6821,
+      "winner": 1,
+      "health": [
+        0,
+        151
+      ],
+      "time": 3780
+    },
+    {
+      "pair": [
+        "sumi",
+        "rin"
+      ],
+      "seed": 17,
+      "winner": 1,
+      "health": [
+        0,
+        629
+      ],
+      "time": 4290
+    },
+    {
+      "pair": [
+        "rin",
+        "sumi"
+      ],
+      "seed": 17,
+      "winner": 0,
+      "health": [
+        629,
+        0
+      ],
+      "time": 4290
+    },
+    {
+      "pair": [
+        "sumi",
+        "rin"
+      ],
+      "seed": 293,
+      "winner": 1,
+      "health": [
+        0,
+        382
+      ],
+      "time": 4021
+    },
+    {
+      "pair": [
+        "rin",
+        "sumi"
+      ],
+      "seed": 293,
+      "winner": 0,
+      "health": [
+        382,
+        0
+      ],
+      "time": 4021
+    },
+    {
+      "pair": [
+        "sumi",
+        "rin"
+      ],
+      "seed": 8249,
+      "winner": 1,
+      "health": [
+        0,
+        441
+      ],
+      "time": 4173
+    },
+    {
+      "pair": [
+        "rin",
+        "sumi"
+      ],
+      "seed": 8249,
+      "winner": 0,
+      "health": [
+        441,
+        0
+      ],
+      "time": 4173
+    },
+    {
+      "pair": [
+        "sumi",
+        "rin"
+      ],
+      "seed": 4127,
+      "winner": 1,
+      "health": [
+        0,
+        205
+      ],
+      "time": 3395
+    },
+    {
+      "pair": [
+        "rin",
+        "sumi"
+      ],
+      "seed": 4127,
+      "winner": 0,
+      "health": [
+        205,
+        0
+      ],
+      "time": 3395
+    },
+    {
+      "pair": [
+        "sumi",
+        "rin"
+      ],
+      "seed": 901,
+      "winner": 1,
+      "health": [
+        0,
+        266
+      ],
+      "time": 3786
+    },
+    {
+      "pair": [
+        "rin",
+        "sumi"
+      ],
+      "seed": 901,
+      "winner": 0,
+      "health": [
+        266,
+        0
+      ],
+      "time": 3786
+    },
+    {
+      "pair": [
+        "sumi",
+        "rin"
+      ],
+      "seed": 177013,
+      "winner": 1,
+      "health": [
+        0,
+        694
+      ],
+      "time": 4184
+    },
+    {
+      "pair": [
+        "rin",
+        "sumi"
+      ],
+      "seed": 177013,
+      "winner": 0,
+      "health": [
+        694,
+        0
+      ],
+      "time": 4184
+    },
+    {
+      "pair": [
+        "sumi",
+        "rin"
+      ],
+      "seed": 6821,
+      "winner": 1,
+      "health": [
+        0,
+        806
+      ],
+      "time": 4167
+    },
+    {
+      "pair": [
+        "rin",
+        "sumi"
+      ],
+      "seed": 6821,
+      "winner": 0,
+      "health": [
+        806,
+        0
+      ],
+      "time": 4167
+    },
+    {
+      "pair": [
+        "sumi",
+        "arco"
+      ],
+      "seed": 17,
+      "winner": 1,
+      "health": [
+        0,
+        362
+      ],
+      "time": 3071
+    },
+    {
+      "pair": [
+        "arco",
+        "sumi"
+      ],
+      "seed": 17,
+      "winner": 0,
+      "health": [
+        362,
+        0
+      ],
+      "time": 3071
+    },
+    {
+      "pair": [
+        "sumi",
+        "arco"
+      ],
+      "seed": 293,
+      "winner": 1,
+      "health": [
+        0,
+        13
+      ],
+      "time": 2883
+    },
+    {
+      "pair": [
+        "arco",
+        "sumi"
+      ],
+      "seed": 293,
+      "winner": 0,
+      "health": [
+        13,
+        0
+      ],
+      "time": 2883
+    },
+    {
+      "pair": [
+        "sumi",
+        "arco"
+      ],
+      "seed": 8249,
+      "winner": 1,
+      "health": [
+        0,
+        520
+      ],
+      "time": 3342
+    },
+    {
+      "pair": [
+        "arco",
+        "sumi"
+      ],
+      "seed": 8249,
+      "winner": 0,
+      "health": [
+        520,
+        0
+      ],
+      "time": 3342
+    },
+    {
+      "pair": [
+        "sumi",
+        "arco"
+      ],
+      "seed": 4127,
+      "winner": 1,
+      "health": [
+        0,
+        89
+      ],
+      "time": 2977
+    },
+    {
+      "pair": [
+        "arco",
+        "sumi"
+      ],
+      "seed": 4127,
+      "winner": 0,
+      "health": [
+        89,
+        0
+      ],
+      "time": 2977
+    },
+    {
+      "pair": [
+        "sumi",
+        "arco"
+      ],
+      "seed": 901,
+      "winner": 0,
+      "health": [
+        41,
+        0
+      ],
+      "time": 3138
+    },
+    {
+      "pair": [
+        "arco",
+        "sumi"
+      ],
+      "seed": 901,
+      "winner": 1,
+      "health": [
+        0,
+        41
+      ],
+      "time": 3138
+    },
+    {
+      "pair": [
+        "sumi",
+        "arco"
+      ],
+      "seed": 177013,
+      "winner": 1,
+      "health": [
+        0,
+        409
+      ],
+      "time": 4014
+    },
+    {
+      "pair": [
+        "arco",
+        "sumi"
+      ],
+      "seed": 177013,
+      "winner": 0,
+      "health": [
+        409,
+        0
+      ],
+      "time": 4014
+    },
+    {
+      "pair": [
+        "sumi",
+        "arco"
+      ],
+      "seed": 6821,
+      "winner": 0,
+      "health": [
+        251,
+        0
+      ],
+      "time": 3285
+    },
+    {
+      "pair": [
+        "arco",
+        "sumi"
+      ],
+      "seed": 6821,
+      "winner": 1,
+      "health": [
+        0,
+        251
+      ],
+      "time": 3285
+    },
+    {
+      "pair": [
+        "sumi",
+        "qin"
+      ],
+      "seed": 17,
+      "winner": 1,
+      "health": [
+        0,
+        80
+      ],
+      "time": 3501
+    },
+    {
+      "pair": [
+        "qin",
+        "sumi"
+      ],
+      "seed": 17,
+      "winner": 0,
+      "health": [
+        80,
+        0
+      ],
+      "time": 3501
+    },
+    {
+      "pair": [
+        "sumi",
+        "qin"
+      ],
+      "seed": 293,
+      "winner": 1,
+      "health": [
+        0,
+        488
+      ],
+      "time": 4016
+    },
+    {
+      "pair": [
+        "qin",
+        "sumi"
+      ],
+      "seed": 293,
+      "winner": 0,
+      "health": [
+        488,
+        0
+      ],
+      "time": 4016
+    },
+    {
+      "pair": [
+        "sumi",
+        "qin"
+      ],
+      "seed": 8249,
+      "winner": 1,
+      "health": [
+        0,
+        468
+      ],
+      "time": 4264
+    },
+    {
+      "pair": [
+        "qin",
+        "sumi"
+      ],
+      "seed": 8249,
+      "winner": 0,
+      "health": [
+        468,
+        0
+      ],
+      "time": 4264
+    },
+    {
+      "pair": [
+        "sumi",
+        "qin"
+      ],
+      "seed": 4127,
+      "winner": 1,
+      "health": [
+        0,
+        503
+      ],
+      "time": 4152
+    },
+    {
+      "pair": [
+        "qin",
+        "sumi"
+      ],
+      "seed": 4127,
+      "winner": 0,
+      "health": [
+        503,
+        0
+      ],
+      "time": 4152
+    },
+    {
+      "pair": [
+        "sumi",
+        "qin"
+      ],
+      "seed": 901,
+      "winner": 1,
+      "health": [
+        0,
+        224
+      ],
+      "time": 3742
+    },
+    {
+      "pair": [
+        "qin",
+        "sumi"
+      ],
+      "seed": 901,
+      "winner": 0,
+      "health": [
+        224,
+        0
+      ],
+      "time": 3742
+    },
+    {
+      "pair": [
+        "sumi",
+        "qin"
+      ],
+      "seed": 177013,
+      "winner": 1,
+      "health": [
+        0,
+        438
+      ],
+      "time": 3657
+    },
+    {
+      "pair": [
+        "qin",
+        "sumi"
+      ],
+      "seed": 177013,
+      "winner": 0,
+      "health": [
+        438,
+        0
+      ],
+      "time": 3657
+    },
+    {
+      "pair": [
+        "sumi",
+        "qin"
+      ],
+      "seed": 6821,
+      "winner": 1,
+      "health": [
+        0,
+        406
+      ],
+      "time": 4189
+    },
+    {
+      "pair": [
+        "qin",
+        "sumi"
+      ],
+      "seed": 6821,
+      "winner": 0,
+      "health": [
+        406,
+        0
+      ],
+      "time": 4189
+    },
+    {
+      "pair": [
+        "iwa",
+        "lie"
+      ],
+      "seed": 17,
+      "winner": 1,
+      "health": [
+        0,
+        774
+      ],
+      "time": 4540
+    },
+    {
+      "pair": [
+        "lie",
+        "iwa"
+      ],
+      "seed": 17,
+      "winner": 0,
+      "health": [
+        774,
+        0
+      ],
+      "time": 4540
+    },
+    {
+      "pair": [
+        "iwa",
+        "lie"
+      ],
+      "seed": 293,
+      "winner": 1,
+      "health": [
+        0,
+        318
+      ],
+      "time": 4327
+    },
+    {
+      "pair": [
+        "lie",
+        "iwa"
+      ],
+      "seed": 293,
+      "winner": 0,
+      "health": [
+        318,
+        0
+      ],
+      "time": 4327
+    },
+    {
+      "pair": [
+        "iwa",
+        "lie"
+      ],
+      "seed": 8249,
+      "winner": 1,
+      "health": [
+        0,
+        516
+      ],
+      "time": 4286
+    },
+    {
+      "pair": [
+        "lie",
+        "iwa"
+      ],
+      "seed": 8249,
+      "winner": 0,
+      "health": [
+        516,
+        0
+      ],
+      "time": 4286
+    },
+    {
+      "pair": [
+        "iwa",
+        "lie"
+      ],
+      "seed": 4127,
+      "winner": 1,
+      "health": [
+        0,
+        329
+      ],
+      "time": 3917
+    },
+    {
+      "pair": [
+        "lie",
+        "iwa"
+      ],
+      "seed": 4127,
+      "winner": 0,
+      "health": [
+        329,
+        0
+      ],
+      "time": 3917
+    },
+    {
+      "pair": [
+        "iwa",
+        "lie"
+      ],
+      "seed": 901,
+      "winner": 1,
+      "health": [
+        0,
+        630
+      ],
+      "time": 4265
+    },
+    {
+      "pair": [
+        "lie",
+        "iwa"
+      ],
+      "seed": 901,
+      "winner": 0,
+      "health": [
+        630,
+        0
+      ],
+      "time": 4265
+    },
+    {
+      "pair": [
+        "iwa",
+        "lie"
+      ],
+      "seed": 177013,
+      "winner": 1,
+      "health": [
+        0,
+        895
+      ],
+      "time": 4529
+    },
+    {
+      "pair": [
+        "lie",
+        "iwa"
+      ],
+      "seed": 177013,
+      "winner": 0,
+      "health": [
+        895,
+        0
+      ],
+      "time": 4529
+    },
+    {
+      "pair": [
+        "iwa",
+        "lie"
+      ],
+      "seed": 6821,
+      "winner": 1,
+      "health": [
+        0,
+        548
+      ],
+      "time": 4398
+    },
+    {
+      "pair": [
+        "lie",
+        "iwa"
+      ],
+      "seed": 6821,
+      "winner": 0,
+      "health": [
+        548,
+        0
+      ],
+      "time": 4398
+    },
+    {
+      "pair": [
+        "iwa",
+        "yue"
+      ],
+      "seed": 17,
+      "winner": 1,
+      "health": [
+        0,
+        33
+      ],
+      "time": 3925
+    },
+    {
+      "pair": [
+        "yue",
+        "iwa"
+      ],
+      "seed": 17,
+      "winner": 0,
+      "health": [
+        33,
+        0
+      ],
+      "time": 3925
+    },
+    {
+      "pair": [
+        "iwa",
+        "yue"
+      ],
+      "seed": 293,
+      "winner": 1,
+      "health": [
+        0,
+        381
+      ],
+      "time": 4394
+    },
+    {
+      "pair": [
+        "yue",
+        "iwa"
+      ],
+      "seed": 293,
+      "winner": 0,
+      "health": [
+        381,
+        0
+      ],
+      "time": 4394
+    },
+    {
+      "pair": [
+        "iwa",
+        "yue"
+      ],
+      "seed": 8249,
+      "winner": 0,
+      "health": [
+        16,
+        0
+      ],
+      "time": 3896
+    },
+    {
+      "pair": [
+        "yue",
+        "iwa"
+      ],
+      "seed": 8249,
+      "winner": 1,
+      "health": [
+        0,
+        16
+      ],
+      "time": 3896
+    },
+    {
+      "pair": [
+        "iwa",
+        "yue"
+      ],
+      "seed": 4127,
+      "winner": 0,
+      "health": [
+        222,
+        0
+      ],
+      "time": 4129
+    },
+    {
+      "pair": [
+        "yue",
+        "iwa"
+      ],
+      "seed": 4127,
+      "winner": 1,
+      "health": [
+        0,
+        222
+      ],
+      "time": 4129
+    },
+    {
+      "pair": [
+        "iwa",
+        "yue"
+      ],
+      "seed": 901,
+      "winner": 0,
+      "health": [
+        153,
+        0
+      ],
+      "time": 4189
+    },
+    {
+      "pair": [
+        "yue",
+        "iwa"
+      ],
+      "seed": 901,
+      "winner": 1,
+      "health": [
+        0,
+        153
+      ],
+      "time": 4189
+    },
+    {
+      "pair": [
+        "iwa",
+        "yue"
+      ],
+      "seed": 177013,
+      "winner": 1,
+      "health": [
+        0,
+        493
+      ],
+      "time": 4243
+    },
+    {
+      "pair": [
+        "yue",
+        "iwa"
+      ],
+      "seed": 177013,
+      "winner": 0,
+      "health": [
+        493,
+        0
+      ],
+      "time": 4243
+    },
+    {
+      "pair": [
+        "iwa",
+        "yue"
+      ],
+      "seed": 6821,
+      "winner": 0,
+      "health": [
+        93,
+        0
+      ],
+      "time": 4156
+    },
+    {
+      "pair": [
+        "yue",
+        "iwa"
+      ],
+      "seed": 6821,
+      "winner": 1,
+      "health": [
+        0,
+        93
+      ],
+      "time": 4156
+    },
+    {
+      "pair": [
+        "iwa",
+        "rin"
+      ],
+      "seed": 17,
+      "winner": 1,
+      "health": [
+        0,
+        388
+      ],
+      "time": 4320
+    },
+    {
+      "pair": [
+        "rin",
+        "iwa"
+      ],
+      "seed": 17,
+      "winner": 0,
+      "health": [
+        388,
+        0
+      ],
+      "time": 4320
+    },
+    {
+      "pair": [
+        "iwa",
+        "rin"
+      ],
+      "seed": 293,
+      "winner": 1,
+      "health": [
+        0,
+        895
+      ],
+      "time": 4693
+    },
+    {
+      "pair": [
+        "rin",
+        "iwa"
+      ],
+      "seed": 293,
+      "winner": 0,
+      "health": [
+        895,
+        0
+      ],
+      "time": 4693
+    },
+    {
+      "pair": [
+        "iwa",
+        "rin"
+      ],
+      "seed": 8249,
+      "winner": 1,
+      "health": [
+        0,
+        1000
+      ],
+      "time": 4705
+    },
+    {
+      "pair": [
+        "rin",
+        "iwa"
+      ],
+      "seed": 8249,
+      "winner": 0,
+      "health": [
+        1000,
+        0
+      ],
+      "time": 4705
+    },
+    {
+      "pair": [
+        "iwa",
+        "rin"
+      ],
+      "seed": 4127,
+      "winner": 1,
+      "health": [
+        0,
+        384
+      ],
+      "time": 4390
+    },
+    {
+      "pair": [
+        "rin",
+        "iwa"
+      ],
+      "seed": 4127,
+      "winner": 0,
+      "health": [
+        384,
+        0
+      ],
+      "time": 4390
+    },
+    {
+      "pair": [
+        "iwa",
+        "rin"
+      ],
+      "seed": 901,
+      "winner": 1,
+      "health": [
+        0,
+        571
+      ],
+      "time": 4577
+    },
+    {
+      "pair": [
+        "rin",
+        "iwa"
+      ],
+      "seed": 901,
+      "winner": 0,
+      "health": [
+        571,
+        0
+      ],
+      "time": 4577
+    },
+    {
+      "pair": [
+        "iwa",
+        "rin"
+      ],
+      "seed": 177013,
+      "winner": 1,
+      "health": [
+        0,
+        629
+      ],
+      "time": 4754
+    },
+    {
+      "pair": [
+        "rin",
+        "iwa"
+      ],
+      "seed": 177013,
+      "winner": 0,
+      "health": [
+        629,
+        0
+      ],
+      "time": 4754
+    },
+    {
+      "pair": [
+        "iwa",
+        "rin"
+      ],
+      "seed": 6821,
+      "winner": 1,
+      "health": [
+        0,
+        251
+      ],
+      "time": 4480
+    },
+    {
+      "pair": [
+        "rin",
+        "iwa"
+      ],
+      "seed": 6821,
+      "winner": 0,
+      "health": [
+        251,
+        0
+      ],
+      "time": 4480
+    },
+    {
+      "pair": [
+        "iwa",
+        "arco"
+      ],
+      "seed": 17,
+      "winner": 1,
+      "health": [
+        0,
+        361
+      ],
+      "time": 4074
+    },
+    {
+      "pair": [
+        "arco",
+        "iwa"
+      ],
+      "seed": 17,
+      "winner": 0,
+      "health": [
+        361,
+        0
+      ],
+      "time": 4074
+    },
+    {
+      "pair": [
+        "iwa",
+        "arco"
+      ],
+      "seed": 293,
+      "winner": 1,
+      "health": [
+        0,
+        703
+      ],
+      "time": 4335
+    },
+    {
+      "pair": [
+        "arco",
+        "iwa"
+      ],
+      "seed": 293,
+      "winner": 0,
+      "health": [
+        703,
+        0
+      ],
+      "time": 4335
+    },
+    {
+      "pair": [
+        "iwa",
+        "arco"
+      ],
+      "seed": 8249,
+      "winner": 1,
+      "health": [
+        0,
+        93
+      ],
+      "time": 4204
+    },
+    {
+      "pair": [
+        "arco",
+        "iwa"
+      ],
+      "seed": 8249,
+      "winner": 0,
+      "health": [
+        93,
+        0
+      ],
+      "time": 4204
+    },
+    {
+      "pair": [
+        "iwa",
+        "arco"
+      ],
+      "seed": 4127,
+      "winner": 1,
+      "health": [
+        0,
+        470
+      ],
+      "time": 4284
+    },
+    {
+      "pair": [
+        "arco",
+        "iwa"
+      ],
+      "seed": 4127,
+      "winner": 0,
+      "health": [
+        470,
+        0
+      ],
+      "time": 4284
+    },
+    {
+      "pair": [
+        "iwa",
+        "arco"
+      ],
+      "seed": 901,
+      "winner": 1,
+      "health": [
+        0,
+        350
+      ],
+      "time": 4383
+    },
+    {
+      "pair": [
+        "arco",
+        "iwa"
+      ],
+      "seed": 901,
+      "winner": 0,
+      "health": [
+        350,
+        0
+      ],
+      "time": 4383
+    },
+    {
+      "pair": [
+        "iwa",
+        "arco"
+      ],
+      "seed": 177013,
+      "winner": 1,
+      "health": [
+        0,
+        189
+      ],
+      "time": 3982
+    },
+    {
+      "pair": [
+        "arco",
+        "iwa"
+      ],
+      "seed": 177013,
+      "winner": 0,
+      "health": [
+        189,
+        0
+      ],
+      "time": 3982
+    },
+    {
+      "pair": [
+        "iwa",
+        "arco"
+      ],
+      "seed": 6821,
+      "winner": 1,
+      "health": [
+        0,
+        443
+      ],
+      "time": 4547
+    },
+    {
+      "pair": [
+        "arco",
+        "iwa"
+      ],
+      "seed": 6821,
+      "winner": 0,
+      "health": [
+        443,
+        0
+      ],
+      "time": 4547
+    },
+    {
+      "pair": [
+        "iwa",
+        "qin"
+      ],
+      "seed": 17,
+      "winner": 1,
+      "health": [
+        0,
+        420
+      ],
+      "time": 3953
+    },
+    {
+      "pair": [
+        "qin",
+        "iwa"
+      ],
+      "seed": 17,
+      "winner": 0,
+      "health": [
+        420,
+        0
+      ],
+      "time": 3953
+    },
+    {
+      "pair": [
+        "iwa",
+        "qin"
+      ],
+      "seed": 293,
+      "winner": 1,
+      "health": [
+        0,
+        840
+      ],
+      "time": 4481
+    },
+    {
+      "pair": [
+        "qin",
+        "iwa"
+      ],
+      "seed": 293,
+      "winner": 0,
+      "health": [
+        840,
+        0
+      ],
+      "time": 4481
+    },
+    {
+      "pair": [
+        "iwa",
+        "qin"
+      ],
+      "seed": 8249,
+      "winner": 0,
+      "health": [
+        287,
+        0
+      ],
+      "time": 4212
+    },
+    {
+      "pair": [
+        "qin",
+        "iwa"
+      ],
+      "seed": 8249,
+      "winner": 1,
+      "health": [
+        0,
+        287
+      ],
+      "time": 4212
+    },
+    {
+      "pair": [
+        "iwa",
+        "qin"
+      ],
+      "seed": 4127,
+      "winner": 1,
+      "health": [
+        0,
+        454
+      ],
+      "time": 4294
+    },
+    {
+      "pair": [
+        "qin",
+        "iwa"
+      ],
+      "seed": 4127,
+      "winner": 0,
+      "health": [
+        454,
+        0
+      ],
+      "time": 4294
+    },
+    {
+      "pair": [
+        "iwa",
+        "qin"
+      ],
+      "seed": 901,
+      "winner": 1,
+      "health": [
+        0,
+        770
+      ],
+      "time": 4516
+    },
+    {
+      "pair": [
+        "qin",
+        "iwa"
+      ],
+      "seed": 901,
+      "winner": 0,
+      "health": [
+        770,
+        0
+      ],
+      "time": 4516
+    },
+    {
+      "pair": [
+        "iwa",
+        "qin"
+      ],
+      "seed": 177013,
+      "winner": 1,
+      "health": [
+        0,
+        831
+      ],
+      "time": 4456
+    },
+    {
+      "pair": [
+        "qin",
+        "iwa"
+      ],
+      "seed": 177013,
+      "winner": 0,
+      "health": [
+        831,
+        0
+      ],
+      "time": 4456
+    },
+    {
+      "pair": [
+        "iwa",
+        "qin"
+      ],
+      "seed": 6821,
+      "winner": 1,
+      "health": [
+        0,
+        91
+      ],
+      "time": 4018
+    },
+    {
+      "pair": [
+        "qin",
+        "iwa"
+      ],
+      "seed": 6821,
+      "winner": 0,
+      "health": [
+        91,
+        0
+      ],
+      "time": 4018
+    },
+    {
+      "pair": [
+        "lie",
+        "yue"
+      ],
+      "seed": 17,
+      "winner": 0,
+      "health": [
+        34,
+        0
+      ],
+      "time": 3846
+    },
+    {
+      "pair": [
+        "yue",
+        "lie"
+      ],
+      "seed": 17,
+      "winner": 1,
+      "health": [
+        0,
+        34
+      ],
+      "time": 3846
+    },
+    {
+      "pair": [
+        "lie",
+        "yue"
+      ],
+      "seed": 293,
+      "winner": 0,
+      "health": [
+        710,
+        0
+      ],
+      "time": 4441
+    },
+    {
+      "pair": [
+        "yue",
+        "lie"
+      ],
+      "seed": 293,
+      "winner": 1,
+      "health": [
+        0,
+        710
+      ],
+      "time": 4441
+    },
+    {
+      "pair": [
+        "lie",
+        "yue"
+      ],
+      "seed": 8249,
+      "winner": 0,
+      "health": [
+        494,
+        0
+      ],
+      "time": 4173
+    },
+    {
+      "pair": [
+        "yue",
+        "lie"
+      ],
+      "seed": 8249,
+      "winner": 1,
+      "health": [
+        0,
+        494
+      ],
+      "time": 4173
+    },
+    {
+      "pair": [
+        "lie",
+        "yue"
+      ],
+      "seed": 4127,
+      "winner": 0,
+      "health": [
+        619,
+        0
+      ],
+      "time": 4434
+    },
+    {
+      "pair": [
+        "yue",
+        "lie"
+      ],
+      "seed": 4127,
+      "winner": 1,
+      "health": [
+        0,
+        619
+      ],
+      "time": 4434
+    },
+    {
+      "pair": [
+        "lie",
+        "yue"
+      ],
+      "seed": 901,
+      "winner": 0,
+      "health": [
+        536,
+        0
+      ],
+      "time": 4316
+    },
+    {
+      "pair": [
+        "yue",
+        "lie"
+      ],
+      "seed": 901,
+      "winner": 1,
+      "health": [
+        0,
+        536
+      ],
+      "time": 4316
+    },
+    {
+      "pair": [
+        "lie",
+        "yue"
+      ],
+      "seed": 177013,
+      "winner": 0,
+      "health": [
+        795,
+        0
+      ],
+      "time": 4261
+    },
+    {
+      "pair": [
+        "yue",
+        "lie"
+      ],
+      "seed": 177013,
+      "winner": 1,
+      "health": [
+        0,
+        795
+      ],
+      "time": 4261
+    },
+    {
+      "pair": [
+        "lie",
+        "yue"
+      ],
+      "seed": 6821,
+      "winner": 0,
+      "health": [
+        840,
+        0
+      ],
+      "time": 4501
+    },
+    {
+      "pair": [
+        "yue",
+        "lie"
+      ],
+      "seed": 6821,
+      "winner": 1,
+      "health": [
+        0,
+        840
+      ],
+      "time": 4501
+    },
+    {
+      "pair": [
+        "lie",
+        "rin"
+      ],
+      "seed": 17,
+      "winner": 0,
+      "health": [
+        648,
+        0
+      ],
+      "time": 4615
+    },
+    {
+      "pair": [
+        "rin",
+        "lie"
+      ],
+      "seed": 17,
+      "winner": 1,
+      "health": [
+        0,
+        648
+      ],
+      "time": 4615
+    },
+    {
+      "pair": [
+        "lie",
+        "rin"
+      ],
+      "seed": 293,
+      "winner": 1,
+      "health": [
+        0,
+        55
+      ],
+      "time": 3840
+    },
+    {
+      "pair": [
+        "rin",
+        "lie"
+      ],
+      "seed": 293,
+      "winner": 0,
+      "health": [
+        55,
+        0
+      ],
+      "time": 3840
+    },
+    {
+      "pair": [
+        "lie",
+        "rin"
+      ],
+      "seed": 8249,
+      "winner": 0,
+      "health": [
+        94,
+        0
+      ],
+      "time": 4020
+    },
+    {
+      "pair": [
+        "rin",
+        "lie"
+      ],
+      "seed": 8249,
+      "winner": 1,
+      "health": [
+        0,
+        94
+      ],
+      "time": 4020
+    },
+    {
+      "pair": [
+        "lie",
+        "rin"
+      ],
+      "seed": 4127,
+      "winner": 0,
+      "health": [
+        68,
+        0
+      ],
+      "time": 3827
+    },
+    {
+      "pair": [
+        "rin",
+        "lie"
+      ],
+      "seed": 4127,
+      "winner": 1,
+      "health": [
+        0,
+        68
+      ],
+      "time": 3827
+    },
+    {
+      "pair": [
+        "lie",
+        "rin"
+      ],
+      "seed": 901,
+      "winner": 1,
+      "health": [
+        0,
+        339
+      ],
+      "time": 4172
+    },
+    {
+      "pair": [
+        "rin",
+        "lie"
+      ],
+      "seed": 901,
+      "winner": 0,
+      "health": [
+        339,
+        0
+      ],
+      "time": 4172
+    },
+    {
+      "pair": [
+        "lie",
+        "rin"
+      ],
+      "seed": 177013,
+      "winner": 0,
+      "health": [
+        94,
+        0
+      ],
+      "time": 4210
+    },
+    {
+      "pair": [
+        "rin",
+        "lie"
+      ],
+      "seed": 177013,
+      "winner": 1,
+      "health": [
+        0,
+        94
+      ],
+      "time": 4210
+    },
+    {
+      "pair": [
+        "lie",
+        "rin"
+      ],
+      "seed": 6821,
+      "winner": 1,
+      "health": [
+        0,
+        485
+      ],
+      "time": 4108
+    },
+    {
+      "pair": [
+        "rin",
+        "lie"
+      ],
+      "seed": 6821,
+      "winner": 0,
+      "health": [
+        485,
+        0
+      ],
+      "time": 4108
+    },
+    {
+      "pair": [
+        "lie",
+        "arco"
+      ],
+      "seed": 17,
+      "winner": 0,
+      "health": [
+        314,
+        0
+      ],
+      "time": 3987
+    },
+    {
+      "pair": [
+        "arco",
+        "lie"
+      ],
+      "seed": 17,
+      "winner": 1,
+      "health": [
+        0,
+        314
+      ],
+      "time": 3987
+    },
+    {
+      "pair": [
+        "lie",
+        "arco"
+      ],
+      "seed": 293,
+      "winner": 0,
+      "health": [
+        251,
+        0
+      ],
+      "time": 4095
+    },
+    {
+      "pair": [
+        "arco",
+        "lie"
+      ],
+      "seed": 293,
+      "winner": 1,
+      "health": [
+        0,
+        251
+      ],
+      "time": 4095
+    },
+    {
+      "pair": [
+        "lie",
+        "arco"
+      ],
+      "seed": 8249,
+      "winner": 0,
+      "health": [
+        642,
+        0
+      ],
+      "time": 4236
+    },
+    {
+      "pair": [
+        "arco",
+        "lie"
+      ],
+      "seed": 8249,
+      "winner": 1,
+      "health": [
+        0,
+        642
+      ],
+      "time": 4236
+    },
+    {
+      "pair": [
+        "lie",
+        "arco"
+      ],
+      "seed": 4127,
+      "winner": 0,
+      "health": [
+        564,
+        0
+      ],
+      "time": 4139
+    },
+    {
+      "pair": [
+        "arco",
+        "lie"
+      ],
+      "seed": 4127,
+      "winner": 1,
+      "health": [
+        0,
+        564
+      ],
+      "time": 4139
+    },
+    {
+      "pair": [
+        "lie",
+        "arco"
+      ],
+      "seed": 901,
+      "winner": 0,
+      "health": [
+        275,
+        0
+      ],
+      "time": 3582
+    },
+    {
+      "pair": [
+        "arco",
+        "lie"
+      ],
+      "seed": 901,
+      "winner": 1,
+      "health": [
+        0,
+        275
+      ],
+      "time": 3582
+    },
+    {
+      "pair": [
+        "lie",
+        "arco"
+      ],
+      "seed": 177013,
+      "winner": 0,
+      "health": [
+        531,
+        0
+      ],
+      "time": 3967
+    },
+    {
+      "pair": [
+        "arco",
+        "lie"
+      ],
+      "seed": 177013,
+      "winner": 1,
+      "health": [
+        0,
+        531
+      ],
+      "time": 3967
+    },
+    {
+      "pair": [
+        "lie",
+        "arco"
+      ],
+      "seed": 6821,
+      "winner": 0,
+      "health": [
+        271,
+        0
+      ],
+      "time": 4116
+    },
+    {
+      "pair": [
+        "arco",
+        "lie"
+      ],
+      "seed": 6821,
+      "winner": 1,
+      "health": [
+        0,
+        271
+      ],
+      "time": 4116
+    },
+    {
+      "pair": [
+        "lie",
+        "qin"
+      ],
+      "seed": 17,
+      "winner": 0,
+      "health": [
+        355,
+        0
+      ],
+      "time": 4072
+    },
+    {
+      "pair": [
+        "qin",
+        "lie"
+      ],
+      "seed": 17,
+      "winner": 1,
+      "health": [
+        0,
+        355
+      ],
+      "time": 4072
+    },
+    {
+      "pair": [
+        "lie",
+        "qin"
+      ],
+      "seed": 293,
+      "winner": 1,
+      "health": [
+        0,
+        488
+      ],
+      "time": 4271
+    },
+    {
+      "pair": [
+        "qin",
+        "lie"
+      ],
+      "seed": 293,
+      "winner": 0,
+      "health": [
+        488,
+        0
+      ],
+      "time": 4271
+    },
+    {
+      "pair": [
+        "lie",
+        "qin"
+      ],
+      "seed": 8249,
+      "winner": 1,
+      "health": [
+        0,
+        279
+      ],
+      "time": 4085
+    },
+    {
+      "pair": [
+        "qin",
+        "lie"
+      ],
+      "seed": 8249,
+      "winner": 0,
+      "health": [
+        279,
+        0
+      ],
+      "time": 4085
+    },
+    {
+      "pair": [
+        "lie",
+        "qin"
+      ],
+      "seed": 4127,
+      "winner": 1,
+      "health": [
+        0,
+        21
+      ],
+      "time": 3415
+    },
+    {
+      "pair": [
+        "qin",
+        "lie"
+      ],
+      "seed": 4127,
+      "winner": 0,
+      "health": [
+        21,
+        0
+      ],
+      "time": 3415
+    },
+    {
+      "pair": [
+        "lie",
+        "qin"
+      ],
+      "seed": 901,
+      "winner": 0,
+      "health": [
+        368,
+        0
+      ],
+      "time": 4134
+    },
+    {
+      "pair": [
+        "qin",
+        "lie"
+      ],
+      "seed": 901,
+      "winner": 1,
+      "health": [
+        0,
+        368
+      ],
+      "time": 4134
+    },
+    {
+      "pair": [
+        "lie",
+        "qin"
+      ],
+      "seed": 177013,
+      "winner": 1,
+      "health": [
+        0,
+        89
+      ],
+      "time": 3823
+    },
+    {
+      "pair": [
+        "qin",
+        "lie"
+      ],
+      "seed": 177013,
+      "winner": 0,
+      "health": [
+        89,
+        0
+      ],
+      "time": 3823
+    },
+    {
+      "pair": [
+        "lie",
+        "qin"
+      ],
+      "seed": 6821,
+      "winner": 0,
+      "health": [
+        384,
+        0
+      ],
+      "time": 4139
+    },
+    {
+      "pair": [
+        "qin",
+        "lie"
+      ],
+      "seed": 6821,
+      "winner": 1,
+      "health": [
+        0,
+        384
+      ],
+      "time": 4139
+    },
+    {
+      "pair": [
+        "yue",
+        "rin"
+      ],
+      "seed": 17,
+      "winner": 1,
+      "health": [
+        0,
+        496
+      ],
+      "time": 4381
+    },
+    {
+      "pair": [
+        "rin",
+        "yue"
+      ],
+      "seed": 17,
+      "winner": 0,
+      "health": [
+        496,
+        0
+      ],
+      "time": 4381
+    },
+    {
+      "pair": [
+        "yue",
+        "rin"
+      ],
+      "seed": 293,
+      "winner": 1,
+      "health": [
+        0,
+        323
+      ],
+      "time": 4141
+    },
+    {
+      "pair": [
+        "rin",
+        "yue"
+      ],
+      "seed": 293,
+      "winner": 0,
+      "health": [
+        323,
+        0
+      ],
+      "time": 4141
+    },
+    {
+      "pair": [
+        "yue",
+        "rin"
+      ],
+      "seed": 8249,
+      "winner": 1,
+      "health": [
+        0,
+        588
+      ],
+      "time": 4431
+    },
+    {
+      "pair": [
+        "rin",
+        "yue"
+      ],
+      "seed": 8249,
+      "winner": 0,
+      "health": [
+        588,
+        0
+      ],
+      "time": 4431
+    },
+    {
+      "pair": [
+        "yue",
+        "rin"
+      ],
+      "seed": 4127,
+      "winner": 1,
+      "health": [
+        0,
+        236
+      ],
+      "time": 4062
+    },
+    {
+      "pair": [
+        "rin",
+        "yue"
+      ],
+      "seed": 4127,
+      "winner": 0,
+      "health": [
+        236,
+        0
+      ],
+      "time": 4062
+    },
+    {
+      "pair": [
+        "yue",
+        "rin"
+      ],
+      "seed": 901,
+      "winner": 1,
+      "health": [
+        0,
+        455
+      ],
+      "time": 4527
+    },
+    {
+      "pair": [
+        "rin",
+        "yue"
+      ],
+      "seed": 901,
+      "winner": 0,
+      "health": [
+        455,
+        0
+      ],
+      "time": 4527
+    },
+    {
+      "pair": [
+        "yue",
+        "rin"
+      ],
+      "seed": 177013,
+      "winner": 1,
+      "health": [
+        0,
+        604
+      ],
+      "time": 4450
+    },
+    {
+      "pair": [
+        "rin",
+        "yue"
+      ],
+      "seed": 177013,
+      "winner": 0,
+      "health": [
+        604,
+        0
+      ],
+      "time": 4450
+    },
+    {
+      "pair": [
+        "yue",
+        "rin"
+      ],
+      "seed": 6821,
+      "winner": 1,
+      "health": [
+        0,
+        469
+      ],
+      "time": 4304
+    },
+    {
+      "pair": [
+        "rin",
+        "yue"
+      ],
+      "seed": 6821,
+      "winner": 0,
+      "health": [
+        469,
+        0
+      ],
+      "time": 4304
+    },
+    {
+      "pair": [
+        "yue",
+        "arco"
+      ],
+      "seed": 17,
+      "winner": 1,
+      "health": [
+        0,
+        393
+      ],
+      "time": 3318
+    },
+    {
+      "pair": [
+        "arco",
+        "yue"
+      ],
+      "seed": 17,
+      "winner": 0,
+      "health": [
+        393,
+        0
+      ],
+      "time": 3318
+    },
+    {
+      "pair": [
+        "yue",
+        "arco"
+      ],
+      "seed": 293,
+      "winner": 0,
+      "health": [
+        524,
+        0
+      ],
+      "time": 3496
+    },
+    {
+      "pair": [
+        "arco",
+        "yue"
+      ],
+      "seed": 293,
+      "winner": 1,
+      "health": [
+        0,
+        524
+      ],
+      "time": 3496
+    },
+    {
+      "pair": [
+        "yue",
+        "arco"
+      ],
+      "seed": 8249,
+      "winner": 0,
+      "health": [
+        354,
+        0
+      ],
+      "time": 3780
+    },
+    {
+      "pair": [
+        "arco",
+        "yue"
+      ],
+      "seed": 8249,
+      "winner": 1,
+      "health": [
+        0,
+        354
+      ],
+      "time": 3780
+    },
+    {
+      "pair": [
+        "yue",
+        "arco"
+      ],
+      "seed": 4127,
+      "winner": 0,
+      "health": [
+        532,
+        0
+      ],
+      "time": 3882
+    },
+    {
+      "pair": [
+        "arco",
+        "yue"
+      ],
+      "seed": 4127,
+      "winner": 1,
+      "health": [
+        0,
+        532
+      ],
+      "time": 3882
+    },
+    {
+      "pair": [
+        "yue",
+        "arco"
+      ],
+      "seed": 901,
+      "winner": 0,
+      "health": [
+        186,
+        0
+      ],
+      "time": 3787
+    },
+    {
+      "pair": [
+        "arco",
+        "yue"
+      ],
+      "seed": 901,
+      "winner": 1,
+      "health": [
+        0,
+        186
+      ],
+      "time": 3787
+    },
+    {
+      "pair": [
+        "yue",
+        "arco"
+      ],
+      "seed": 177013,
+      "winner": 0,
+      "health": [
+        136,
+        0
+      ],
+      "time": 3968
+    },
+    {
+      "pair": [
+        "arco",
+        "yue"
+      ],
+      "seed": 177013,
+      "winner": 1,
+      "health": [
+        0,
+        136
+      ],
+      "time": 3968
+    },
+    {
+      "pair": [
+        "yue",
+        "arco"
+      ],
+      "seed": 6821,
+      "winner": 1,
+      "health": [
+        0,
+        130
+      ],
+      "time": 3938
+    },
+    {
+      "pair": [
+        "arco",
+        "yue"
+      ],
+      "seed": 6821,
+      "winner": 0,
+      "health": [
+        130,
+        0
+      ],
+      "time": 3938
+    },
+    {
+      "pair": [
+        "yue",
+        "qin"
+      ],
+      "seed": 17,
+      "winner": 0,
+      "health": [
+        309,
+        0
+      ],
+      "time": 4091
+    },
+    {
+      "pair": [
+        "qin",
+        "yue"
+      ],
+      "seed": 17,
+      "winner": 1,
+      "health": [
+        0,
+        309
+      ],
+      "time": 4091
+    },
+    {
+      "pair": [
+        "yue",
+        "qin"
+      ],
+      "seed": 293,
+      "winner": 1,
+      "health": [
+        0,
+        815
+      ],
+      "time": 4394
+    },
+    {
+      "pair": [
+        "qin",
+        "yue"
+      ],
+      "seed": 293,
+      "winner": 0,
+      "health": [
+        815,
+        0
+      ],
+      "time": 4394
+    },
+    {
+      "pair": [
+        "yue",
+        "qin"
+      ],
+      "seed": 8249,
+      "winner": 1,
+      "health": [
+        0,
+        562
+      ],
+      "time": 4224
+    },
+    {
+      "pair": [
+        "qin",
+        "yue"
+      ],
+      "seed": 8249,
+      "winner": 0,
+      "health": [
+        562,
+        0
+      ],
+      "time": 4224
+    },
+    {
+      "pair": [
+        "yue",
+        "qin"
+      ],
+      "seed": 4127,
+      "winner": 1,
+      "health": [
+        0,
+        546
+      ],
+      "time": 4287
+    },
+    {
+      "pair": [
+        "qin",
+        "yue"
+      ],
+      "seed": 4127,
+      "winner": 0,
+      "health": [
+        546,
+        0
+      ],
+      "time": 4287
+    },
+    {
+      "pair": [
+        "yue",
+        "qin"
+      ],
+      "seed": 901,
+      "winner": 1,
+      "health": [
+        0,
+        431
+      ],
+      "time": 4285
+    },
+    {
+      "pair": [
+        "qin",
+        "yue"
+      ],
+      "seed": 901,
+      "winner": 0,
+      "health": [
+        431,
+        0
+      ],
+      "time": 4285
+    },
+    {
+      "pair": [
+        "yue",
+        "qin"
+      ],
+      "seed": 177013,
+      "winner": 1,
+      "health": [
+        0,
+        719
+      ],
+      "time": 4384
+    },
+    {
+      "pair": [
+        "qin",
+        "yue"
+      ],
+      "seed": 177013,
+      "winner": 0,
+      "health": [
+        719,
+        0
+      ],
+      "time": 4384
+    },
+    {
+      "pair": [
+        "yue",
+        "qin"
+      ],
+      "seed": 6821,
+      "winner": 0,
+      "health": [
+        53,
+        0
+      ],
+      "time": 3783
+    },
+    {
+      "pair": [
+        "qin",
+        "yue"
+      ],
+      "seed": 6821,
+      "winner": 1,
+      "health": [
+        0,
+        53
+      ],
+      "time": 3783
+    },
+    {
+      "pair": [
+        "rin",
+        "arco"
+      ],
+      "seed": 17,
+      "winner": 0,
+      "health": [
+        668,
+        0
+      ],
+      "time": 4252
+    },
+    {
+      "pair": [
+        "arco",
+        "rin"
+      ],
+      "seed": 17,
+      "winner": 1,
+      "health": [
+        0,
+        668
+      ],
+      "time": 4252
+    },
+    {
+      "pair": [
+        "rin",
+        "arco"
+      ],
+      "seed": 293,
+      "winner": 0,
+      "health": [
+        446,
+        0
+      ],
+      "time": 4252
+    },
+    {
+      "pair": [
+        "arco",
+        "rin"
+      ],
+      "seed": 293,
+      "winner": 1,
+      "health": [
+        0,
+        446
+      ],
+      "time": 4252
+    },
+    {
+      "pair": [
+        "rin",
+        "arco"
+      ],
+      "seed": 8249,
+      "winner": 0,
+      "health": [
+        357,
+        0
+      ],
+      "time": 4285
+    },
+    {
+      "pair": [
+        "arco",
+        "rin"
+      ],
+      "seed": 8249,
+      "winner": 1,
+      "health": [
+        0,
+        357
+      ],
+      "time": 4285
+    },
+    {
+      "pair": [
+        "rin",
+        "arco"
+      ],
+      "seed": 4127,
+      "winner": 1,
+      "health": [
+        0,
+        164
+      ],
+      "time": 4054
+    },
+    {
+      "pair": [
+        "arco",
+        "rin"
+      ],
+      "seed": 4127,
+      "winner": 0,
+      "health": [
+        164,
+        0
+      ],
+      "time": 4054
+    },
+    {
+      "pair": [
+        "rin",
+        "arco"
+      ],
+      "seed": 901,
+      "winner": 0,
+      "health": [
+        922,
+        0
+      ],
+      "time": 4570
+    },
+    {
+      "pair": [
+        "arco",
+        "rin"
+      ],
+      "seed": 901,
+      "winner": 1,
+      "health": [
+        0,
+        922
+      ],
+      "time": 4570
+    },
+    {
+      "pair": [
+        "rin",
+        "arco"
+      ],
+      "seed": 177013,
+      "winner": 0,
+      "health": [
+        384,
+        0
+      ],
+      "time": 4222
+    },
+    {
+      "pair": [
+        "arco",
+        "rin"
+      ],
+      "seed": 177013,
+      "winner": 1,
+      "health": [
+        0,
+        384
+      ],
+      "time": 4222
+    },
+    {
+      "pair": [
+        "rin",
+        "arco"
+      ],
+      "seed": 6821,
+      "winner": 0,
+      "health": [
+        152,
+        0
+      ],
+      "time": 4091
+    },
+    {
+      "pair": [
+        "arco",
+        "rin"
+      ],
+      "seed": 6821,
+      "winner": 1,
+      "health": [
+        0,
+        152
+      ],
+      "time": 4091
+    },
+    {
+      "pair": [
+        "rin",
+        "qin"
+      ],
+      "seed": 17,
+      "winner": 0,
+      "health": [
+        535,
+        0
+      ],
+      "time": 4350
+    },
+    {
+      "pair": [
+        "qin",
+        "rin"
+      ],
+      "seed": 17,
+      "winner": 1,
+      "health": [
+        0,
+        535
+      ],
+      "time": 4350
+    },
+    {
+      "pair": [
+        "rin",
+        "qin"
+      ],
+      "seed": 293,
+      "winner": 0,
+      "health": [
+        120,
+        0
+      ],
+      "time": 4100
+    },
+    {
+      "pair": [
+        "qin",
+        "rin"
+      ],
+      "seed": 293,
+      "winner": 1,
+      "health": [
+        0,
+        120
+      ],
+      "time": 4100
+    },
+    {
+      "pair": [
+        "rin",
+        "qin"
+      ],
+      "seed": 8249,
+      "winner": 1,
+      "health": [
+        0,
+        196
+      ],
+      "time": 4060
+    },
+    {
+      "pair": [
+        "qin",
+        "rin"
+      ],
+      "seed": 8249,
+      "winner": 0,
+      "health": [
+        196,
+        0
+      ],
+      "time": 4060
+    },
+    {
+      "pair": [
+        "rin",
+        "qin"
+      ],
+      "seed": 4127,
+      "winner": 0,
+      "health": [
+        179,
+        0
+      ],
+      "time": 4269
+    },
+    {
+      "pair": [
+        "qin",
+        "rin"
+      ],
+      "seed": 4127,
+      "winner": 1,
+      "health": [
+        0,
+        179
+      ],
+      "time": 4269
+    },
+    {
+      "pair": [
+        "rin",
+        "qin"
+      ],
+      "seed": 901,
+      "winner": 0,
+      "health": [
+        179,
+        0
+      ],
+      "time": 3982
+    },
+    {
+      "pair": [
+        "qin",
+        "rin"
+      ],
+      "seed": 901,
+      "winner": 1,
+      "health": [
+        0,
+        179
+      ],
+      "time": 3982
+    },
+    {
+      "pair": [
+        "rin",
+        "qin"
+      ],
+      "seed": 177013,
+      "winner": 0,
+      "health": [
+        319,
+        0
+      ],
+      "time": 4423
+    },
+    {
+      "pair": [
+        "qin",
+        "rin"
+      ],
+      "seed": 177013,
+      "winner": 1,
+      "health": [
+        0,
+        319
+      ],
+      "time": 4423
+    },
+    {
+      "pair": [
+        "rin",
+        "qin"
+      ],
+      "seed": 6821,
+      "winner": 0,
+      "health": [
+        404,
+        0
+      ],
+      "time": 4508
+    },
+    {
+      "pair": [
+        "qin",
+        "rin"
+      ],
+      "seed": 6821,
+      "winner": 1,
+      "health": [
+        0,
+        404
+      ],
+      "time": 4508
+    },
+    {
+      "pair": [
+        "arco",
+        "qin"
+      ],
+      "seed": 17,
+      "winner": 1,
+      "health": [
+        0,
+        554
+      ],
+      "time": 4398
+    },
+    {
+      "pair": [
+        "qin",
+        "arco"
+      ],
+      "seed": 17,
+      "winner": 0,
+      "health": [
+        554,
+        0
+      ],
+      "time": 4398
+    },
+    {
+      "pair": [
+        "arco",
+        "qin"
+      ],
+      "seed": 293,
+      "winner": 1,
+      "health": [
+        0,
+        511
+      ],
+      "time": 4243
+    },
+    {
+      "pair": [
+        "qin",
+        "arco"
+      ],
+      "seed": 293,
+      "winner": 0,
+      "health": [
+        511,
+        0
+      ],
+      "time": 4243
+    },
+    {
+      "pair": [
+        "arco",
+        "qin"
+      ],
+      "seed": 8249,
+      "winner": 1,
+      "health": [
+        0,
+        676
+      ],
+      "time": 4449
+    },
+    {
+      "pair": [
+        "qin",
+        "arco"
+      ],
+      "seed": 8249,
+      "winner": 0,
+      "health": [
+        676,
+        0
+      ],
+      "time": 4449
+    },
+    {
+      "pair": [
+        "arco",
+        "qin"
+      ],
+      "seed": 4127,
+      "winner": 1,
+      "health": [
+        0,
+        384
+      ],
+      "time": 4110
+    },
+    {
+      "pair": [
+        "qin",
+        "arco"
+      ],
+      "seed": 4127,
+      "winner": 0,
+      "health": [
+        384,
+        0
+      ],
+      "time": 4110
+    },
+    {
+      "pair": [
+        "arco",
+        "qin"
+      ],
+      "seed": 901,
+      "winner": 1,
+      "health": [
+        0,
+        558
+      ],
+      "time": 4265
+    },
+    {
+      "pair": [
+        "qin",
+        "arco"
+      ],
+      "seed": 901,
+      "winner": 0,
+      "health": [
+        558,
+        0
+      ],
+      "time": 4265
+    },
+    {
+      "pair": [
+        "arco",
+        "qin"
+      ],
+      "seed": 177013,
+      "winner": null,
+      "health": [
+        0,
+        0
+      ],
+      "time": 3735
+    },
+    {
+      "pair": [
+        "qin",
+        "arco"
+      ],
+      "seed": 177013,
+      "winner": null,
+      "health": [
+        0,
+        0
+      ],
+      "time": 3735
+    },
+    {
+      "pair": [
+        "arco",
+        "qin"
+      ],
+      "seed": 6821,
+      "winner": 1,
+      "health": [
+        0,
+        212
+      ],
+      "time": 3741
+    },
+    {
+      "pair": [
+        "qin",
+        "arco"
+      ],
+      "seed": 6821,
+      "winner": 0,
+      "health": [
+        212,
+        0
+      ],
+      "time": 3741
+    }
+  ],
+  "seeds": [
+    17,
+    293,
+    8249,
+    4127,
+    901,
+    177013,
+    6821
+  ]
+}

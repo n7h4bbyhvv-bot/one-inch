@@ -1,0 +1,19 @@
+{
+  "url": "http://localhost:4180/",
+  "passed": 11,
+  "checks": [
+    "two accessible full guard timers sit below each health bar",
+    "real U/I consume both reserves independently and show 1.5 seconds at halfway",
+    "switching standing, crouch and retreat guards shares one timer and automatically drops at 180F",
+    "continued held guard cannot automatically renew after lockout",
+    "release and rest rearm the guard with a partial reserve, then refill to 3.0 seconds",
+    "hitstop and paused inspection freeze the displayed and logical guard reserve",
+    "actual K jab is blocked with reserve and hits after automatic exhaustion",
+    "training dummy obeys exhaustion, rests to full and resumes without retreating",
+    "actual R starts a fresh round with full independent timers",
+    "normal running real U input expires after about 3 seconds and works again only after release/rest",
+    "390px layout keeps both below-health guard timers readable without overflow"
+  ],
+  "errors": [],
+  "bundle": "./assets/index-B5TamsvT.js"
+}
